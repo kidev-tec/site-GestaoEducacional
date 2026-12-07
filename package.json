@@ -7,7 +7,10 @@
   ],
   "scripts": {
     "test": "npm test --workspaces --if-present",
-    "typecheck": "npm --prefix apps/web run build"
+    "typecheck": "npm --prefix apps/web run build",
+    "setup": "npm ci",
+    "doctor": "node scripts/doctor.mjs",
+    "verify": "npm run doctor && npm run typecheck && npm test && python3 scripts/validate_kit.py"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^3.2.4",

@@ -6,6 +6,8 @@ Escopo deste repositório: Frontend React/Vite/TypeScript com pacote de tokens e
 
 ## Quickstart (Node.js 22)
 
+Interface de fundação: `npm run setup`, `npm run doctor`, `npm run verify` (Python 3 necessário para validação documental). O verify local do Desktop valida main/typecheck/testes; build integrado requer o checkout irmão do site.
+
 Comandos identificados nos manifests: `npm ci`; `npm run typecheck` (inclui build); `npm test` (Vitest com cobertura no workspace web); `npm run dev -w @erp/web`; `npm run build -w @erp/web`.
 
 Use dados sintéticos e ambiente autorizado. Consulte a configuração real, o workflow `.github/workflows/gates.yml` e os resultados do CI do commit antes de declarar PASS. Não existe comprovação de onboarding limpo neste documento.
