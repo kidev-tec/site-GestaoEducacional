@@ -10,11 +10,11 @@ export default defineConfig({
     include: ['test/**/*.test.tsx', 'test/**/*.test.ts'],
     coverage: {
       provider: 'v8',
-      reporter: ['text'],
+      reporter: ['text', 'json-summary'],
       all: true,
       include: ['src/hooks/useData.ts', 'src/lib/**/*.ts', 'src/api-client/client.ts'],
       exclude: ['src/api-client/openapi.snapshot.json'],
-      thresholds: { statements: 100, branches: 100, lines: 100, perFile: true }
+      thresholds: { statements: 100, branches: 100, functions: 100, lines: 100, perFile: true }
     },
   },
 });
