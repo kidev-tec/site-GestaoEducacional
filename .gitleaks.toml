@@ -1,0 +1,10 @@
+# gitleaks — secret scanning (D-12). Allowlist só para fixtures de teste, com justificativa.
+title = "gitleaks config"
+
+[allowlist]
+description = "fixtures de teste com tokens falsos e snapshots OpenAPI de exemplo"
+paths = [
+  '''apps/web/src/api-client/openapi\.snapshot\.json''',
+  '''apps/web/test/.*''',
+  '''packages/.*/test/.*''',
+]

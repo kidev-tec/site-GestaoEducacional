@@ -1,7 +1,7 @@
 name: gates
 on:
   push:
-    branches: [main, staging, staging-local, 'feat/**']
+    branches: [main, staging, staging-local, "feat/**"]
   pull_request:
     branches: [main, staging, staging-local]
 jobs:
@@ -12,8 +12,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-          cache: 'npm'
+          node-version: "22"
+          cache: "npm"
           cache-dependency-path: package-lock.json
       - run: npm ci
       - name: Typecheck + build (tsc --noEmit && vite build)

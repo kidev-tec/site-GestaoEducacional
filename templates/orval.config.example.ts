@@ -1,6 +1,6 @@
 // EXEMPLO — requer que o OpenAPI real esteja em packages/api-contract/openapi.yaml.
 // Orval moderno aceita cliente react-query, transport fetch e mocks MSW.
-import { defineConfig } from 'orval';
+import { defineConfig } from 'orval'
 
 export default defineConfig({
   erpApi: {
@@ -14,4 +14,4 @@ export default defineConfig({
       mock: true,
     },
   },
-});
+})

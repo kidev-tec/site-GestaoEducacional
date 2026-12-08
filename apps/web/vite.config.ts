@@ -1,5 +1,5 @@
-import { defineConfig } from 'vitest/config';
-import react from '@vitejs/plugin-react';
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   base: './', // relativo: necessário para file:// no Electron (G6b)
@@ -14,7 +14,7 @@ export default defineConfig({
       all: true,
       include: ['src/hooks/useData.ts', 'src/lib/**/*.ts', 'src/api-client/client.ts'],
       exclude: ['src/api-client/openapi.snapshot.json'],
-      thresholds: { statements: 100, branches: 100, functions: 100, lines: 100, perFile: true }
+      thresholds: { statements: 100, branches: 100, functions: 100, lines: 100, perFile: true },
     },
   },
-});
+})

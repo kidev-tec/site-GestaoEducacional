@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "repo": "site-GestaoEducacional",
+  "lane": "pr",
+  "jobs": [
+    "setup-doctor",
+    "lint-format",
+    "typecheck",
+    "unit-coverage",
+    "web-build",
+    "kit-validate",
+    "gpg-verify",
+    "secret-scan",
+    "sast-codeql",
+    "dependency-audit",
+    "sbom-licenses",
+    "quality-gate"
+  ],
+  "nightlyJobs": ["mutation-score", "full-audit"],
+  "releaseJobs": ["release-manifest", "release-verify", "release-gate"]
+}

@@ -4,12 +4,12 @@
 
 Quatro métricas para **domínio crítico** (no mínimo core IAM, autorização, tenant isolation, finanças, matrícula, licenciamento):
 
-| Threshold | Alvo | Aplicação |
-|---|---|---|
-| Statements | 100% | por arquivo de código de negócio crítico |
-| Branches | 100% | cada decisão coberta; validar casos negativos |
-| Functions | 100% | todas as funções exercitadas |
-| Lines | 100% | todas as linhas executáveis exercitadas |
+| Threshold  | Alvo | Aplicação                                     |
+| ---------- | ---- | --------------------------------------------- |
+| Statements | 100% | por arquivo de código de negócio crítico      |
+| Branches   | 100% | cada decisão coberta; validar casos negativos |
+| Functions  | 100% | todas as funções exercitadas                  |
+| Lines      | 100% | todas as linhas executáveis exercitadas       |
 
 Cobertura será medida em Vitest com `all`/`include` e `perFile`, não só nos arquivos importados pelos testes. Não excluir código difícil de cobrir, não adicionar `istanbul ignore` sem RFC aprovada, não manipular cobertura com testes sem assert. Generated code, declarações de tipos, arquivos puramente de tooling e mocks podem ser excluídos por política escrita; a exclusão deve ser listada e revisada.
 

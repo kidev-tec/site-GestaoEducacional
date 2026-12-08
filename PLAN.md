@@ -9,19 +9,19 @@ Antes de qualquer implementação, consultar `ARCHITECTURE.md` e `DESIGN.md`. S�
 
 ## Objetivo e restrições
 
-Desenvolver **ERP SaaS original** com núcleo transversal (organizações/tenants, IAM, controles, contratos, cobrança de módulos, trilhas de auditoria e orquestração) e **vertical Educação** (captação, matrículas, contratos, pedagógico e financeiro). Inspiração de experiência operacional na F10/Hermes autorizados; arquitetura e interface independentes. Marca conceito: *a receita do sucesso*, como composição de processos, não estética de cozinha.
+Desenvolver **ERP SaaS original** com núcleo transversal (organizações/tenants, IAM, controles, contratos, cobrança de módulos, trilhas de auditoria e orquestração) e **vertical Educação** (captação, matrículas, contratos, pedagógico e financeiro). Inspiração de experiência operacional na F10/Hermes autorizados; arquitetura e interface independentes. Marca conceito: _a receita do sucesso_, como composição de processos, não estética de cozinha.
 
 ### Sequência de implementação — ordem de valor, não datas imaginárias
 
-| Estágio | Entregáveis obrigatórios | Gate de saída |
-|---|---|---|
-| G0 Descoberta | autorização REA, ICP, mapa da escola, requisitos observados/inferidos, riscos, dicionário | autorização + escopo + evidências rastreáveis |
-| G1 Especificações | MOC, RFC/ADRs, bounded contexts, contrato de API, personas, 3 specs canônicas e matriz de riscos | aprovação humana dos ADRs/contratos críticos |
-| G2 Núcleo | CI, authn/authz, tenant isolation, audit, event/outbox, entitlements, design system | 100/100/100/100 no core crítico + segurança/revisão |
-| G3 Fluxo escolar | prospect → matrícula → contrato → título financeiro → acompanhamento | 100% jornadas P0 cobertas por E2E em CI; integração e rollback |
-| G4 Piloto | carga sintética, migração ensaiada, treinamento, métricas e monitoramento | aprovação humana; critérios de saída do piloto |
-| G5 Escala | catálogo de módulos, billing, hardening, extensões e integrações | contratos versionados; telemetria e SLIs aferidos |
-| G6 Multi-indústria | protótipo segundo vertical com tenant isolado e core sem dependência educacional | ADR e caso comercial aprovados, sem retrabalho disruptivo |
+| Estágio            | Entregáveis obrigatórios                                                                         | Gate de saída                                                  |
+| ------------------ | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
+| G0 Descoberta      | autorização REA, ICP, mapa da escola, requisitos observados/inferidos, riscos, dicionário        | autorização + escopo + evidências rastreáveis                  |
+| G1 Especificações  | MOC, RFC/ADRs, bounded contexts, contrato de API, personas, 3 specs canônicas e matriz de riscos | aprovação humana dos ADRs/contratos críticos                   |
+| G2 Núcleo          | CI, authn/authz, tenant isolation, audit, event/outbox, entitlements, design system              | 100/100/100/100 no core crítico + segurança/revisão            |
+| G3 Fluxo escolar   | prospect → matrícula → contrato → título financeiro → acompanhamento                             | 100% jornadas P0 cobertas por E2E em CI; integração e rollback |
+| G4 Piloto          | carga sintética, migração ensaiada, treinamento, métricas e monitoramento                        | aprovação humana; critérios de saída do piloto                 |
+| G5 Escala          | catálogo de módulos, billing, hardening, extensões e integrações                                 | contratos versionados; telemetria e SLIs aferidos              |
+| G6 Multi-indústria | protótipo segundo vertical com tenant isolado e core sem dependência educacional                 | ADR e caso comercial aprovados, sem retrabalho disruptivo      |
 
 ## Lanes concorrentes permitidas
 
@@ -35,7 +35,7 @@ Não paralelizar escrita nos mesmos arquivos/domínios; agentes escritores usam 
 
 ## Backlog e encadeamento
 
-Fonte de verdade de escopo: `backlog/CARDS-DADOS.json` e `cards/<ID>.md`. Cada card terá uma `specs/cards/<ID>.md` *DRAFT* até ser refinada. Nem as 123 specs geradas nem os critérios preliminares são afirmações de comportamento verificado.
+Fonte de verdade de escopo: `backlog/CARDS-DADOS.json` e `cards/<ID>.md`. Cada card terá uma `specs/cards/<ID>.md` _DRAFT_ até ser refinada. Nem as 123 specs geradas nem os critérios preliminares são afirmações de comportamento verificado.
 
 ## Políticas de release
 
@@ -47,7 +47,7 @@ Fonte de verdade de escopo: `backlog/CARDS-DADOS.json` e `cards/<ID>.md`. Cada c
 
 ## Decisões ainda abertas
 
-- Qual produto exatamente é o *Hermes*, versão e titular de autorização.
+- Qual produto exatamente é o _Hermes_, versão e titular de autorização.
 - Stack/ORM, hospedagem, faixa de clientes e volume esperado.
 - Segmento escolar inicial: cursos livres, educação regular, idiomas, técnico etc.
 - Estratégia de pagamentos/fiscal e os países/estados abrangidos.

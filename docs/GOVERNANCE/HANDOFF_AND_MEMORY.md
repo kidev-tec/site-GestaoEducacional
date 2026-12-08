@@ -3,6 +3,7 @@
 A memória real é a coleção versionada em `state/`, nunca uma suposição baseada em conversas anteriores.
 
 Após cada unidade de trabalho, atualizar:
+
 - `PROJECT_STATE.md`: estágio, releases, cards, build real.
 - `DECISIONS.md`: decisões aceitas com link para ADRs.
 - `OPEN_QUESTIONS.md`: dúvidas que bloqueiam.

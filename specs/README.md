@@ -1,7 +1,7 @@
 # Specs — comportamento a aprovar antes do desenvolvimento
 
 - `cards/`: 123 specs iniciais geradas automaticamente do backlog. **Status DRAFT, não aprovadas.**
-- `canonical/`: exemplos trabalhados mais detalhados e *ainda sujeitos à aprovação*.
+- `canonical/`: exemplos trabalhados mais detalhados e _ainda sujeitos à aprovação_.
 - `contracts/`: contrato OpenAPI ilustrativo. Não publica API real, nem descreve sistema em produção.
 - `traceability.json`: mapeia IDs do backlog para docs e specs.
 

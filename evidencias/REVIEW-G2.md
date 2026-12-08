@@ -3,6 +3,7 @@
 Data: 2026-11-08 · Revisor: orchestrator em modo reviewer (takeover solicitado pelo usuário)
 
 ## Checklist
+
 1. **Boundary core→education**: grep em packages/core/src → VAZIO ✓ (core não importa vertical)
 2. **Exclusões de cobertura**: sem istanbul ignore, sem .skip/.only ✓
 3. **Asserts fracos**: 2 findings (toBeTruthy em audit.test.ts:11-12) → CORRIGIDOS no commit seguinte (ISO parse + monotonicidade)

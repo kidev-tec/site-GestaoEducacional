@@ -3,6 +3,7 @@
 Veredito: **APPROVED** @ commit 071fa03, worktree limpo.
 
 Evidências do reviewer:
+
 - `parseReaisToCents` regex estrito; recusa 0,001, 1,999, sinais, notação científica, zero; apenas centavos inteiros positivos safe-integer.
 - LedgerView usa o parser; nenhum `Math.round` em apps/web/src.
 - Testes CORS cobrem localhost/127.0.0.1 permitidos e origem maliciosa/"null" negadas.

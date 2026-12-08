@@ -14,7 +14,7 @@ Use dados sintéticos e ambiente autorizado. Consulte a configuração real, o w
 
 Referência visual DRAFT: [Figma — Developer handoff](https://www.figma.com/design/0cdOykyAtBsSdtayWGt9cF?node-id=11-299). Proposta de governança [Three Contracts Standard — PR #1](https://github.com/kidev-tec/api-GestaoEducacional/pull/1), não aprovada automaticamente.
 
-Plataforma SaaS modular, primeiro vertical Educação, expansível a outros setores mediante viabilidade e ADR. Conceito visual: *a receita do sucesso* (metáfora sofisticada para jornadas e combinações de capacidades, nunca design culinário). Inspiração de UX em fluxos familiares, produto original.
+Plataforma SaaS modular, primeiro vertical Educação, expansível a outros setores mediante viabilidade e ADR. Conceito visual: _a receita do sucesso_ (metáfora sofisticada para jornadas e combinações de capacidades, nunca design culinário). Inspiração de UX em fluxos familiares, produto original.
 
 ## Faça nesta ordem
 
