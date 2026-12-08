@@ -186,7 +186,7 @@ jobs:
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             PR=${{ github.event.pull_request.number }}
             gh api "repos/${{ github.repository }}/pulls/${PR}/commits" --paginate > pr-commits.json
-            UNSIGNED=$(jq -r '[.[] | select(.verification.verified != true) | .sha] | join(" ")' pr-commits.json)
+            UNSIGNED=$(jq -r '[.[] | select(.commit.verification.verified != true) | .sha] | join(" ")' pr-commits.json)
             if [ -n "$UNSIGNED" ]; then
               echo "FAIL: commits sem assinatura válida: $UNSIGNED"
               exit 1
