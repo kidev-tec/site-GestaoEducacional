@@ -18,7 +18,7 @@ let checked = 0
 for (const f of readdirSync(wfDir)) {
   if (!f.endsWith('.yml') && !f.endsWith('.yaml')) continue
   const text = readFileSync(join(wfDir, f), 'utf8')
-  for (const m of text.matchAll(/uses:\s*([\w.-]+\/[\w.-]+\/[\w.-]+)@([^\s#]+)/g)) {
+  for (const m of text.matchAll(/uses:\s*([\w.-]+(?:\/[\w.-]+){1,2})@([^\s#]+)/g)) {
     const [, action, ref] = m
     checked++
     const _local = action.replace('/site-GestaoEducacional', '')

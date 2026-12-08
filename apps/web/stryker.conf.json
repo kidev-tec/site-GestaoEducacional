@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stryker-mutator/stryker-js/master/packages/api/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "src/lib/**/*.ts",
+    "src/api-client/**/*.ts",
+    "src/hooks/**/*.ts",
+    "src/hooks/**/*.tsx"
+  ],
+  "thresholds": { "break": 95, "high": 95, "low": 90 },
+  "timeoutMS": 15000,
+  "concurrency": 2,
+  "reporters": ["json", "progress", "clear-text"],
+  "reportFileName": "reports/mutation/mutation.json"
+}

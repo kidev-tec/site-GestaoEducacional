@@ -1,0 +1,2175 @@
+{
+  "@ampproject/remapping@2.3.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/ampproject/remapping",
+    "publisher": "Justin Ridgewell",
+    "email": "jridgewell@google.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@ampproject/remapping",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@ampproject/remapping/LICENSE"
+  },
+  "@asamuzakjp/css-color@3.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/asamuzaK/cssColor",
+    "publisher": "asamuzaK",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@asamuzakjp/css-color",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@asamuzakjp/css-color/LICENSE"
+  },
+  "@babel/code-frame@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/code-frame",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/code-frame/LICENSE"
+  },
+  "@babel/compat-data@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/compat-data",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/compat-data/LICENSE"
+  },
+  "@babel/core@7.29.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/core",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/core/LICENSE"
+  },
+  "@babel/generator@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/generator",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/generator/LICENSE"
+  },
+  "@babel/helper-compilation-targets@7.29.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets/LICENSE"
+  },
+  "@babel/helper-globals@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-globals",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-globals/LICENSE"
+  },
+  "@babel/helper-module-imports@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-module-imports",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-module-imports/LICENSE"
+  },
+  "@babel/helper-module-transforms@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-module-transforms",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-module-transforms/LICENSE"
+  },
+  "@babel/helper-plugin-utils@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-plugin-utils",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-plugin-utils/LICENSE"
+  },
+  "@babel/helper-string-parser@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-string-parser",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-string-parser/LICENSE"
+  },
+  "@babel/helper-validator-identifier@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-validator-identifier",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-validator-identifier/LICENSE"
+  },
+  "@babel/helper-validator-option@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-validator-option",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-validator-option/LICENSE"
+  },
+  "@babel/helpers@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helpers",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helpers/LICENSE"
+  },
+  "@babel/parser@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/parser",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/parser/LICENSE"
+  },
+  "@babel/plugin-transform-react-jsx-self@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/plugin-transform-react-jsx-self",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/plugin-transform-react-jsx-self/LICENSE"
+  },
+  "@babel/plugin-transform-react-jsx-source@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/plugin-transform-react-jsx-source",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/plugin-transform-react-jsx-source/LICENSE"
+  },
+  "@babel/runtime@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/runtime",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/runtime/LICENSE"
+  },
+  "@babel/template@7.29.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/template",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/template/LICENSE"
+  },
+  "@babel/traverse@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/traverse",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/traverse/LICENSE"
+  },
+  "@babel/types@7.29.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/babel/babel",
+    "publisher": "The Babel Team",
+    "url": "https://babel.dev/team",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/types",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/types/LICENSE"
+  },
+  "@bcoe/v8-coverage@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/bcoe/v8-coverage",
+    "publisher": "Charles Samborski",
+    "email": "demurgos@demurgos.net",
+    "url": "https://demurgos.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@bcoe/v8-coverage",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@bcoe/v8-coverage/LICENSE.md"
+  },
+  "@biomejs/biome@2.6.10": {
+    "licenses": "MIT OR Apache-2.0",
+    "repository": "https://github.com/biomejs/biome",
+    "publisher": "Emanuele Stoppa",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@biomejs/biome",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@biomejs/biome/LICENSE-APACHE"
+  },
+  "@biomejs/cli-linux-x64@2.6.10": {
+    "licenses": "MIT OR Apache-2.0",
+    "repository": "https://github.com/biomejs/biome",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@biomejs/cli-linux-x64"
+  },
+  "@csstools/color-helpers@5.1.0": {
+    "licenses": "MIT-0",
+    "repository": "https://github.com/csstools/postcss-plugins",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/color-helpers",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/color-helpers/LICENSE.md"
+  },
+  "@csstools/css-calc@2.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/csstools/postcss-plugins",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-calc",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-calc/LICENSE.md"
+  },
+  "@csstools/css-color-parser@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/csstools/postcss-plugins",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-color-parser",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-color-parser/LICENSE.md"
+  },
+  "@csstools/css-parser-algorithms@3.0.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/csstools/postcss-plugins",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-parser-algorithms",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-parser-algorithms/LICENSE.md"
+  },
+  "@csstools/css-tokenizer@3.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/csstools/postcss-plugins",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-tokenizer",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@csstools/css-tokenizer/LICENSE.md"
+  },
+  "@cyclonedx/cyclonedx-library@10.5.1": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/CycloneDX/cyclonedx-javascript-library",
+    "publisher": "Jan Kowalleck",
+    "url": "https://github.com/jkowalleck",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-library",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-library/LICENSE",
+    "noticeFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-library/NOTICE"
+  },
+  "@cyclonedx/cyclonedx-npm@7.0.1": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/CycloneDX/cyclonedx-node-npm",
+    "publisher": "Jan Kowalleck",
+    "url": "https://github.com/jkowalleck",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-npm",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-npm/LICENSE",
+    "noticeFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@cyclonedx/cyclonedx-npm/NOTICE"
+  },
+  "@erp/tokens@0.1.0": {
+    "licenses": "UNLICENSED",
+    "private": true,
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@erp/tokens"
+  },
+  "@erp/web@0.1.0": {
+    "licenses": "UNLICENSED",
+    "private": true,
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@erp/web"
+  },
+  "@esbuild/linux-x64@0.25.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/evanw/esbuild",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@esbuild/linux-x64",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@esbuild/linux-x64/README.md"
+  },
+  "@esbuild/linux-x64@0.28.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/evanw/esbuild",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite/node_modules/@esbuild/linux-x64",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite/node_modules/@esbuild/linux-x64/README.md"
+  },
+  "@isaacs/cliui@8.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/yargs/cliui",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@isaacs/cliui",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@isaacs/cliui/LICENSE.txt"
+  },
+  "@istanbuljs/schema@0.1.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/istanbuljs/schema",
+    "publisher": "Corey Farrell",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@istanbuljs/schema",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@istanbuljs/schema/LICENSE"
+  },
+  "@jridgewell/gen-mapping@0.3.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/gen-mapping",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/gen-mapping/LICENSE"
+  },
+  "@jridgewell/remapping@2.3.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/remapping",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/remapping/LICENSE"
+  },
+  "@jridgewell/resolve-uri@3.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/resolve-uri",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/resolve-uri",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/resolve-uri/LICENSE"
+  },
+  "@jridgewell/sourcemap-codec@1.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/sourcemap-codec",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/sourcemap-codec/LICENSE"
+  },
+  "@jridgewell/trace-mapping@0.3.31": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/trace-mapping",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@jridgewell/trace-mapping/LICENSE"
+  },
+  "@pkgjs/parseargs@0.11.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/pkgjs/parseargs",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@pkgjs/parseargs",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@pkgjs/parseargs/LICENSE"
+  },
+  "@rolldown/pluginutils@1.0.0-beta.27": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rolldown/rolldown",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rolldown/pluginutils",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rolldown/pluginutils/LICENSE"
+  },
+  "@rollup/rollup-linux-x64-gnu@4.68.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rollup/rollup",
+    "publisher": "Lukas Taegert-Atkinson",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rollup/rollup-linux-x64-gnu",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rollup/rollup-linux-x64-gnu/README.md"
+  },
+  "@rollup/rollup-linux-x64-musl@4.68.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rollup/rollup",
+    "publisher": "Lukas Taegert-Atkinson",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rollup/rollup-linux-x64-musl",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@rollup/rollup-linux-x64-musl/README.md"
+  },
+  "@testing-library/dom@10.4.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/testing-library/dom-testing-library",
+    "publisher": "Kent C. Dodds",
+    "email": "me@kentcdodds.com",
+    "url": "https://kentcdodds.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/dom",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/dom/LICENSE"
+  },
+  "@testing-library/react@16.3.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/testing-library/react-testing-library",
+    "publisher": "Kent C. Dodds",
+    "email": "me@kentcdodds.com",
+    "url": "https://kentcdodds.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/react",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/react/LICENSE"
+  },
+  "@testing-library/user-event@14.6.10": {
+    "licenses": "MIT",
+    "repository": "https://github.com/testing-library/user-event",
+    "publisher": "Giorgio Polvara",
+    "email": "polvara@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/user-event",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@testing-library/user-event/LICENSE"
+  },
+  "@types/aria-query@5.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/aria-query",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/aria-query/LICENSE"
+  },
+  "@types/babel__core@7.20.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__core",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__core/LICENSE"
+  },
+  "@types/babel__generator@7.27.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__generator",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__generator/LICENSE"
+  },
+  "@types/babel__template@7.4.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__template",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__template/LICENSE"
+  },
+  "@types/babel__traverse@7.28.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__traverse",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/babel__traverse/LICENSE"
+  },
+  "@types/chai@5.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/chai",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/chai/LICENSE"
+  },
+  "@types/deep-eql@4.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/deep-eql",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/deep-eql/LICENSE"
+  },
+  "@types/estree@1.0.10": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/estree",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/estree/LICENSE"
+  },
+  "@types/node@26.6.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/node",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/node/LICENSE"
+  },
+  "@types/react-dom@19.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/react-dom",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/react-dom/LICENSE"
+  },
+  "@types/react@19.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/react",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@types/react/LICENSE"
+  },
+  "@vitejs/plugin-react@4.7.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitejs/vite-plugin-react",
+    "publisher": "Evan You",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitejs/plugin-react",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitejs/plugin-react/LICENSE"
+  },
+  "@vitest/coverage-v8@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "publisher": "Anthony Fu",
+    "email": "anthonyfu117@hotmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/coverage-v8",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/coverage-v8/LICENSE"
+  },
+  "@vitest/expect@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/expect",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/expect/LICENSE"
+  },
+  "@vitest/mocker@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/mocker",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/mocker/LICENSE"
+  },
+  "@vitest/pretty-format@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/pretty-format",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/pretty-format/LICENSE"
+  },
+  "@vitest/runner@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/runner",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/runner/LICENSE"
+  },
+  "@vitest/snapshot@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/snapshot",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/snapshot/LICENSE"
+  },
+  "@vitest/spy@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/spy",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/spy/LICENSE"
+  },
+  "@vitest/utils@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/utils",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@vitest/utils/LICENSE"
+  },
+  "abbrev@1.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/abbrev-js",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/abbrev",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/abbrev/LICENSE"
+  },
+  "agent-base@7.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/agent-base",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/agent-base/LICENSE"
+  },
+  "ansi-regex@5.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-regex",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/ansi-regex",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/ansi-regex/license"
+  },
+  "ansi-regex@6.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-regex",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ansi-regex",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ansi-regex/license"
+  },
+  "ansi-styles@3.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-styles",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/ansi-styles",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/ansi-styles/license"
+  },
+  "ansi-styles@4.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-styles",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi-cjs/node_modules/ansi-styles",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi-cjs/node_modules/ansi-styles/license"
+  },
+  "ansi-styles@5.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-styles",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ansi-styles",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ansi-styles/license"
+  },
+  "ansi-styles@6.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-styles",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi/node_modules/ansi-styles",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi/node_modules/ansi-styles/license"
+  },
+  "aria-query@5.3.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/A11yance/aria-query",
+    "publisher": "Jesse Beach",
+    "email": "splendidnoise@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/aria-query",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/aria-query/LICENSE"
+  },
+  "array-find-index@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/array-find-index",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/array-find-index",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/array-find-index/license"
+  },
+  "asap@2.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kriskowal/asap",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/asap",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/asap/LICENSE.md"
+  },
+  "assertion-error@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/assertion-error",
+    "publisher": "Jake Luer",
+    "email": "jake@qualiancy.com",
+    "url": "http://qualiancy.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/assertion-error",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/assertion-error/LICENSE"
+  },
+  "ast-v8-to-istanbul@0.3.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/AriPerkkio/ast-v8-to-istanbul",
+    "publisher": "Ari Perkkiö",
+    "email": "ari.perkkio@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ast-v8-to-istanbul",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ast-v8-to-istanbul/LICENSE"
+  },
+  "balanced-match@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/balanced-match",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/balanced-match",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/balanced-match/LICENSE.md"
+  },
+  "balanced-match@4.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/balanced-match",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/balanced-match",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/balanced-match/LICENSE.md"
+  },
+  "baseline-browser-mapping@2.11.37": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/web-platform-dx/baseline-browser-mapping",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/baseline-browser-mapping",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/baseline-browser-mapping/LICENSE.txt"
+  },
+  "brace-expansion@1.1.22": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/brace-expansion",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/brace-expansion/LICENSE"
+  },
+  "brace-expansion@2.1.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/brace-expansion",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/brace-expansion/LICENSE"
+  },
+  "brace-expansion@5.0.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/brace-expansion",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/brace-expansion/LICENSE"
+  },
+  "browserslist@4.29.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/browserslist/browserslist",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.es",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/browserslist",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/browserslist/LICENSE"
+  },
+  "cac@6.7.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/egoist/cac",
+    "publisher": "egoist",
+    "email": "0x142857@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cac",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cac/LICENSE"
+  },
+  "caniuse-lite@1.0.30001826": {
+    "licenses": "CC-BY-4.0",
+    "repository": "https://github.com/browserslist/caniuse-lite",
+    "publisher": "Ben Briggs",
+    "email": "beneb.info@gmail.com",
+    "url": "http://beneb.info",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/caniuse-lite",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/caniuse-lite/LICENSE"
+  },
+  "chai@5.3.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/chai",
+    "publisher": "Jake Luer",
+    "email": "jake@alogicalparadox.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chai",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chai/LICENSE"
+  },
+  "chalk@2.4.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/chalk",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/license"
+  },
+  "check-error@2.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/check-error",
+    "publisher": "Jake Luer",
+    "email": "jake@alogicalparadox.com",
+    "url": "http://alogicalparadox.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/check-error",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/check-error/LICENSE"
+  },
+  "color-convert@1.9.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Qix-/color-convert",
+    "publisher": "Heather Arthur",
+    "email": "fayearthur@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/color-convert",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/color-convert/LICENSE"
+  },
+  "color-convert@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Qix-/color-convert",
+    "publisher": "Heather Arthur",
+    "email": "fayearthur@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/color-convert",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/color-convert/LICENSE"
+  },
+  "color-name@1.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/dfcreative/color-name",
+    "publisher": "DY",
+    "email": "dfcreative@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/color-name",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/color-name/LICENSE"
+  },
+  "color-name@1.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/colorjs/color-name",
+    "publisher": "DY",
+    "email": "dfcreative@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/color-name",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/color-name/LICENSE"
+  },
+  "commander@14.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tj/commander.js",
+    "publisher": "TJ Holowaychuk",
+    "email": "tj@vision-media.ca",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/commander",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/commander/LICENSE"
+  },
+  "concat-map@0.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/substack/node-concat-map",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/concat-map",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/concat-map/LICENSE"
+  },
+  "convert-source-map@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/thlorenz/convert-source-map",
+    "publisher": "Thorsten Lorenz",
+    "email": "thlorenz@gmx.de",
+    "url": "http://thlorenz.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/convert-source-map",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/convert-source-map/LICENSE"
+  },
+  "cross-spawn@7.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/moxystudio/node-cross-spawn",
+    "publisher": "André Cruz",
+    "email": "andre@moxy.studio",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cross-spawn",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cross-spawn/LICENSE"
+  },
+  "cssstyle@4.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/cssstyle",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cssstyle",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/cssstyle/LICENSE"
+  },
+  "csstype@3.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/frenic/csstype",
+    "publisher": "Fredrik Nicol",
+    "email": "fredrik.nicol@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/csstype",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/csstype/LICENSE"
+  },
+  "data-urls@5.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/data-urls",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/data-urls",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/data-urls/LICENSE.txt"
+  },
+  "debug@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/visionmedia/debug",
+    "publisher": "TJ Holowaychuk",
+    "email": "tj@vision-media.ca",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/license-checker/node_modules/debug",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/license-checker/node_modules/debug/LICENSE"
+  },
+  "debug@4.4.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/debug-js/debug",
+    "publisher": "Josh Junon",
+    "url": "https://github.com/qix-",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/debug",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/debug/LICENSE"
+  },
+  "debuglog@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sam-github/node-debuglog",
+    "publisher": "Sam Roberts",
+    "email": "sam@strongloop.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/debuglog",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/debuglog/LICENSE"
+  },
+  "decimal.js@10.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/MikeMcl/decimal.js",
+    "publisher": "Michael Mclaughlin",
+    "email": "M8ch88l@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/decimal.js",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/decimal.js/LICENCE.md"
+  },
+  "deep-eql@5.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/deep-eql",
+    "publisher": "Jake Luer",
+    "email": "jake@alogicalparadox.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/deep-eql",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/deep-eql/LICENSE"
+  },
+  "dequal@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lukeed/dequal",
+    "publisher": "Luke Edwards",
+    "email": "luke.edwards05@gmail.com",
+    "url": "https://lukeed.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dequal",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dequal/license"
+  },
+  "dezalgo@1.0.4": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/dezalgo",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dezalgo",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dezalgo/LICENSE"
+  },
+  "dom-accessibility-api@0.5.16": {
+    "licenses": "MIT",
+    "repository": "https://github.com/eps1lon/dom-accessibility-api",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dom-accessibility-api",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/dom-accessibility-api/LICENSE.md"
+  },
+  "eastasianwidth@0.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/komagata/eastasianwidth",
+    "publisher": "Masaki Komagata",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/eastasianwidth",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/eastasianwidth/README.md"
+  },
+  "electron-to-chromium@1.5.483": {
+    "licenses": "ISC",
+    "repository": "https://github.com/Kilian/electron-to-chromium",
+    "publisher": "Kilian Valkhof",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/electron-to-chromium",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/electron-to-chromium/LICENSE"
+  },
+  "emoji-regex@8.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/emoji-regex",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/emoji-regex",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/emoji-regex/LICENSE-MIT.txt"
+  },
+  "emoji-regex@9.2.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/emoji-regex",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/emoji-regex",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/emoji-regex/LICENSE-MIT.txt"
+  },
+  "entities@6.0.1": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/fb55/entities",
+    "publisher": "Felix Boehm",
+    "email": "me@feedic.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/entities",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/entities/LICENSE"
+  },
+  "es-errors@1.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/es-errors",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/es-errors",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/es-errors/LICENSE"
+  },
+  "es-module-lexer@1.7.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/guybedford/es-module-lexer",
+    "publisher": "Guy Bedford",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/es-module-lexer",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/es-module-lexer/LICENSE"
+  },
+  "esbuild@0.25.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/evanw/esbuild",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/esbuild",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/esbuild/LICENSE.md"
+  },
+  "esbuild@0.28.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/evanw/esbuild",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite/node_modules/esbuild",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite/node_modules/esbuild/LICENSE.md"
+  },
+  "escalade@3.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lukeed/escalade",
+    "publisher": "Luke Edwards",
+    "email": "luke.edwards05@gmail.com",
+    "url": "https://lukeed.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/escalade",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/escalade/license"
+  },
+  "escape-string-regexp@1.0.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/escape-string-regexp",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/escape-string-regexp",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/escape-string-regexp/license"
+  },
+  "estree-walker@3.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Rich-Harris/estree-walker",
+    "publisher": "Rich Harris",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/estree-walker",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/estree-walker/LICENSE"
+  },
+  "expect-type@1.4.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/mmkal/expect-type",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/expect-type",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/expect-type/LICENSE"
+  },
+  "fdir@6.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/thecodrr/fdir",
+    "publisher": "thecodrr",
+    "email": "thecodrr@protonmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/fdir",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/fdir/LICENSE"
+  },
+  "foreground-child@3.3.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/tapjs/foreground-child",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/foreground-child",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/foreground-child/LICENSE"
+  },
+  "fs.realpath@1.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/fs.realpath",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/fs.realpath",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/fs.realpath/LICENSE"
+  },
+  "function-bind@1.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Raynos/function-bind",
+    "publisher": "Raynos",
+    "email": "raynos2@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/function-bind",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/function-bind/LICENSE"
+  },
+  "gensync@1.0.0-beta.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/loganfsmyth/gensync",
+    "publisher": "Logan Smyth",
+    "email": "loganfsmyth@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/gensync",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/gensync/LICENSE"
+  },
+  "glob@10.5.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-glob",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "https://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/LICENSE"
+  },
+  "glob@7.2.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-glob",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/glob",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/glob/LICENSE"
+  },
+  "graceful-fs@4.2.12": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/node-graceful-fs",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/graceful-fs",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/graceful-fs/LICENSE.md"
+  },
+  "has-flag@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/has-flag",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/has-flag",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/has-flag/license"
+  },
+  "has-flag@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/has-flag",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/has-flag",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/has-flag/license"
+  },
+  "hasown@2.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/hasOwn",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hasown",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hasown/LICENSE"
+  },
+  "hosted-git-info@2.8.9": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/hosted-git-info",
+    "publisher": "Rebecca Turner",
+    "email": "me@re-becca.org",
+    "url": "http://re-becca.org",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/hosted-git-info",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/hosted-git-info/LICENSE"
+  },
+  "hosted-git-info@9.0.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/hosted-git-info",
+    "publisher": "GitHub Inc.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hosted-git-info",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hosted-git-info/LICENSE"
+  },
+  "html-encoding-sniffer@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/html-encoding-sniffer",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/html-encoding-sniffer",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/html-encoding-sniffer/LICENSE.txt"
+  },
+  "html-escaper@2.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/WebReflection/html-escaper",
+    "publisher": "Andrea Giammarchi",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/html-escaper",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/html-escaper/LICENSE.txt"
+  },
+  "http-proxy-agent@7.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/http-proxy-agent",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/http-proxy-agent/LICENSE"
+  },
+  "https-proxy-agent@7.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/https-proxy-agent",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/https-proxy-agent/LICENSE"
+  },
+  "iconv-lite@0.6.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ashtuchkin/iconv-lite",
+    "publisher": "Alexander Shtuchkin",
+    "email": "ashtuchkin@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/iconv-lite",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/iconv-lite/LICENSE"
+  },
+  "inflight@1.0.6": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/inflight",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/inflight",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/inflight/LICENSE"
+  },
+  "inherits@2.0.4": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/inherits",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/inherits",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/inherits/LICENSE"
+  },
+  "is-core-module@2.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/is-core-module",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-core-module",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-core-module/LICENSE"
+  },
+  "is-fullwidth-code-point@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/is-fullwidth-code-point",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-fullwidth-code-point",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-fullwidth-code-point/license"
+  },
+  "is-potential-custom-element-name@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/is-potential-custom-element-name",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-potential-custom-element-name",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/is-potential-custom-element-name/LICENSE-MIT.txt"
+  },
+  "isexe@2.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/isexe",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/isexe",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/isexe/LICENSE"
+  },
+  "istanbul-lib-coverage@3.2.2": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/istanbuljs/istanbuljs",
+    "publisher": "Krishnan Anantheswaran",
+    "email": "kananthmail-github@yahoo.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-coverage",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-coverage/LICENSE"
+  },
+  "istanbul-lib-report@3.0.1": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/istanbuljs/istanbuljs",
+    "publisher": "Krishnan Anantheswaran",
+    "email": "kananthmail-github@yahoo.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-report",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-report/LICENSE"
+  },
+  "istanbul-lib-source-maps@5.0.6": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/istanbuljs/istanbuljs",
+    "publisher": "Krishnan Anantheswaran",
+    "email": "kananthmail-github@yahoo.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-source-maps",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-lib-source-maps/LICENSE"
+  },
+  "istanbul-reports@3.2.0": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/istanbuljs/istanbuljs",
+    "publisher": "Krishnan Anantheswaran",
+    "email": "kananthmail-github@yahoo.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-reports",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/istanbul-reports/LICENSE"
+  },
+  "jackspeak@3.4.3": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/jackspeak",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jackspeak",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jackspeak/LICENSE.md"
+  },
+  "js-tokens@10.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lydell/js-tokens",
+    "publisher": "Simon Lydell",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/js-tokens",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/js-tokens/LICENSE"
+  },
+  "js-tokens@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lydell/js-tokens",
+    "publisher": "Simon Lydell",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/code-frame/node_modules/js-tokens",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/code-frame/node_modules/js-tokens/LICENSE"
+  },
+  "js-tokens@9.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lydell/js-tokens",
+    "publisher": "Simon Lydell",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-literal/node_modules/js-tokens",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-literal/node_modules/js-tokens/LICENSE"
+  },
+  "jsdom@26.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/jsdom",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jsdom",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jsdom/LICENSE.txt"
+  },
+  "jsesc@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/jsesc",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jsesc",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/jsesc/LICENSE-MIT.txt"
+  },
+  "json-parse-even-better-errors@2.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/npm/json-parse-even-better-errors",
+    "publisher": "Kat Marchán",
+    "email": "kzm@zkat.tech",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/json-parse-even-better-errors",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/json-parse-even-better-errors/LICENSE.md"
+  },
+  "json5@2.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/json5/json5",
+    "publisher": "Aseem Kishore",
+    "email": "aseem.kishore@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/json5",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/json5/LICENSE.md"
+  },
+  "license-checker@25.0.1": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/davglass/license-checker",
+    "publisher": "Dav Glass",
+    "email": "davglass@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/license-checker",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/license-checker/LICENSE"
+  },
+  "loupe@3.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/loupe",
+    "publisher": "Veselin Todorov",
+    "email": "hi@vesln.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/loupe",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/loupe/LICENSE"
+  },
+  "lru-cache@10.4.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-lru-cache",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/lru-cache",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/lru-cache/LICENSE"
+  },
+  "lru-cache@11.5.4": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/node-lru-cache",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hosted-git-info/node_modules/lru-cache",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/hosted-git-info/node_modules/lru-cache/LICENSE.md"
+  },
+  "lru-cache@5.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-lru-cache",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets/node_modules/lru-cache",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets/node_modules/lru-cache/LICENSE"
+  },
+  "lz-string@1.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/pieroxy/lz-string",
+    "publisher": "pieroxy",
+    "email": "pieroxy@pieroxy.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/lz-string",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/lz-string/LICENSE"
+  },
+  "magic-string@0.30.21": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Rich-Harris/magic-string",
+    "publisher": "Rich Harris",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/magic-string",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/magic-string/LICENSE"
+  },
+  "magicast@0.3.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/unjs/magicast",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/magicast",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/magicast/LICENSE"
+  },
+  "make-dir@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/make-dir",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/make-dir",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/make-dir/license"
+  },
+  "minimatch@10.2.6": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minimatch",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minimatch/LICENSE.md"
+  },
+  "minimatch@3.1.5": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/minimatch",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/minimatch/LICENSE"
+  },
+  "minimatch@9.0.9": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/minimatch",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/glob/node_modules/minimatch/LICENSE"
+  },
+  "minimist@1.2.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/minimistjs/minimist",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minimist",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minimist/LICENSE"
+  },
+  "minipass@7.1.3": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/minipass",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minipass",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/minipass/LICENSE.md"
+  },
+  "mkdirp@0.5.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/substack/node-mkdirp",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/mkdirp",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/mkdirp/LICENSE"
+  },
+  "ms@2.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vercel/ms",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ms",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ms/license.md"
+  },
+  "nanoid@3.3.20": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ai/nanoid",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.ru",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nanoid",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nanoid/LICENSE"
+  },
+  "node-releases@2.0.63": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chicoxyzzy/node-releases",
+    "publisher": "Sergey Rubanov",
+    "email": "chi187@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/node-releases",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/node-releases/LICENSE"
+  },
+  "nopt@4.0.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/nopt",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nopt",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nopt/LICENSE"
+  },
+  "normalize-package-data@2.5.0": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/npm/normalize-package-data",
+    "publisher": "Meryn Stol",
+    "email": "merynstol@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/normalize-package-data",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/normalize-package-data/LICENSE"
+  },
+  "normalize-package-data@8.0.0": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/npm/normalize-package-data",
+    "publisher": "GitHub Inc.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/normalize-package-data",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/normalize-package-data/LICENSE"
+  },
+  "npm-normalize-package-bin@1.0.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/npm-normalize-package-bin",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "https://izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/npm-normalize-package-bin",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/npm-normalize-package-bin/LICENSE"
+  },
+  "nwsapi@2.2.28": {
+    "licenses": "MIT",
+    "repository": "https://github.com/dperini/nwsapi",
+    "publisher": "Diego Perini",
+    "email": "diego.perini@gmail.com",
+    "url": "https://www.iport.it/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nwsapi",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/nwsapi/LICENSE"
+  },
+  "once@1.4.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/once",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/once",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/once/LICENSE"
+  },
+  "os-homedir@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/os-homedir",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/os-homedir",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/os-homedir/license"
+  },
+  "os-tmpdir@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/os-tmpdir",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/os-tmpdir",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/os-tmpdir/license"
+  },
+  "osenv@0.1.5": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/osenv",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/osenv",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/osenv/LICENSE"
+  },
+  "package-json-from-dist@1.0.1": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/package-json-from-dist",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "https://izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/package-json-from-dist",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/package-json-from-dist/LICENSE.md"
+  },
+  "packageurl-js@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/package-url/packageurl-js",
+    "publisher": "the purl authors",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/packageurl-js",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/packageurl-js/LICENSE"
+  },
+  "parse5@7.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inikulin/parse5",
+    "publisher": "Ivan Nikulin",
+    "email": "ifaaan@gmail.com",
+    "url": "https://github.com/inikulin",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/parse5",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/parse5/LICENSE"
+  },
+  "path-is-absolute@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/path-is-absolute",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-is-absolute",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-is-absolute/license"
+  },
+  "path-key@3.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/path-key",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-key",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-key/license"
+  },
+  "path-parse@1.0.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jbgutierrez/path-parse",
+    "publisher": "Javier Blanco",
+    "email": "http://jbgutierrez.info",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-parse",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-parse/LICENSE"
+  },
+  "path-scurry@1.11.1": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/path-scurry",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "https://blog.izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-scurry",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/path-scurry/LICENSE.md"
+  },
+  "pathe@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/unjs/pathe",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pathe",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pathe/LICENSE"
+  },
+  "pathval@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/pathval",
+    "publisher": "Veselin Todorov",
+    "email": "hi@vesln.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pathval",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pathval/LICENSE"
+  },
+  "picocolors@1.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/alexeyraspopov/picocolors",
+    "publisher": "Alexey Raspopov",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/picocolors",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/picocolors/LICENSE"
+  },
+  "picomatch@4.0.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/micromatch/picomatch",
+    "publisher": "Jon Schlinkert",
+    "url": "https://github.com/jonschlinkert",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/picomatch",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/picomatch/LICENSE"
+  },
+  "postcss@8.5.32": {
+    "licenses": "MIT",
+    "repository": "https://github.com/postcss/postcss",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.es",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/postcss",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/postcss/LICENSE"
+  },
+  "pretty-format@27.5.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/facebook/jest",
+    "publisher": "James Kyle",
+    "email": "me@thejameskyle.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pretty-format",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/pretty-format/LICENSE"
+  },
+  "punycode@2.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/punycode.js",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/punycode",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/punycode/LICENSE-MIT.txt"
+  },
+  "react-dom@19.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/react/react",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-dom",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-dom/LICENSE"
+  },
+  "react-is@17.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/facebook/react",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-is",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-is/LICENSE"
+  },
+  "react-refresh@0.17.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/facebook/react",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-refresh",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react-refresh/LICENSE"
+  },
+  "react@19.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/react/react",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/react/LICENSE"
+  },
+  "read-installed@4.0.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/read-installed",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-installed",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-installed/LICENSE"
+  },
+  "read-package-json@2.1.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/read-package-json",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/LICENSE"
+  },
+  "readdir-scoped-modules@1.1.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/readdir-scoped-modules",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/readdir-scoped-modules",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/readdir-scoped-modules/LICENSE"
+  },
+  "resolve@1.22.14": {
+    "licenses": "MIT",
+    "repository": "https://github.com/browserify/resolve",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/resolve",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/resolve/LICENSE"
+  },
+  "rollup@4.68.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rollup/rollup",
+    "publisher": "Rich Harris",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/rollup",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/rollup/LICENSE.md"
+  },
+  "rrweb-cssom@0.8.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rrweb-io/CSSOM",
+    "publisher": "Nikita Vasilyev",
+    "email": "me@elv1s.ru",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/rrweb-cssom",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/rrweb-cssom/LICENSE.txt"
+  },
+  "safer-buffer@2.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ChALkeR/safer-buffer",
+    "publisher": "Nikita Skovoroda",
+    "email": "chalkerx@gmail.com",
+    "url": "https://github.com/ChALkeR",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/safer-buffer",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/safer-buffer/LICENSE"
+  },
+  "saxes@6.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/lddubeau/saxes",
+    "publisher": "Louis-Dominique Dubeau",
+    "email": "ldd@lddubeau.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/saxes",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/saxes/README.md"
+  },
+  "scheduler@0.28.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/react/react",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/scheduler",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/scheduler/LICENSE"
+  },
+  "semver@5.7.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/semver",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/read-package-json/node_modules/semver/LICENSE"
+  },
+  "semver@6.3.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets/node_modules/semver",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@babel/helper-compilation-targets/node_modules/semver/LICENSE"
+  },
+  "semver@7.8.6": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/semver",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/semver/LICENSE"
+  },
+  "shebang-command@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kevva/shebang-command",
+    "publisher": "Kevin Mårtensson",
+    "email": "kevinmartensson@gmail.com",
+    "url": "github.com/kevva",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/shebang-command",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/shebang-command/license"
+  },
+  "shebang-regex@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/shebang-regex",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/shebang-regex",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/shebang-regex/license"
+  },
+  "siginfo@2.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/emilbayes/siginfo",
+    "publisher": "Emil Bay",
+    "email": "github@tixz.dk",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/siginfo",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/siginfo/LICENSE"
+  },
+  "signal-exit@4.1.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/tapjs/signal-exit",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/signal-exit",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/signal-exit/LICENSE.txt"
+  },
+  "slide@1.1.6": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/slide-flow-control",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/slide",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/slide/LICENSE"
+  },
+  "source-map-js@1.2.2": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/7rulnik/source-map-js",
+    "publisher": "Valentin 7rulnik Semirulnik",
+    "email": "v7rulnik@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/source-map-js",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/source-map-js/LICENSE"
+  },
+  "spdx-compare@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kemitchell/spdx-compare.js",
+    "publisher": "Kyle E. Mitchell",
+    "email": "kyle@kemitchell.com",
+    "url": "https://kemitchell.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-compare",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-compare/LICENSE.md"
+  },
+  "spdx-correct@3.2.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/jslicense/spdx-correct.js",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-correct",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-correct/LICENSE"
+  },
+  "spdx-exceptions@2.5.0": {
+    "licenses": "CC-BY-3.0",
+    "repository": "https://github.com/kemitchell/spdx-exceptions.json",
+    "publisher": "The Linux Foundation",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-exceptions",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-exceptions/README.md"
+  },
+  "spdx-expression-parse@3.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jslicense/spdx-expression-parse.js",
+    "publisher": "Kyle E. Mitchell",
+    "email": "kyle@kemitchell.com",
+    "url": "https://kemitchell.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-correct/node_modules/spdx-expression-parse",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-correct/node_modules/spdx-expression-parse/LICENSE"
+  },
+  "spdx-expression-parse@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jslicense/spdx-expression-parse.js",
+    "publisher": "Kyle E. Mitchell",
+    "email": "kyle@kemitchell.com",
+    "url": "https://kemitchell.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-expression-parse",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-expression-parse/LICENSE"
+  },
+  "spdx-license-ids@3.0.24": {
+    "licenses": "CC0-1.0",
+    "repository": "https://github.com/jslicense/spdx-license-ids",
+    "publisher": "Shinnosuke Watanabe",
+    "url": "https://github.com/shinnn",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-license-ids",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-license-ids/README.md"
+  },
+  "spdx-ranges@2.1.1": {
+    "licenses": "(MIT AND CC-BY-3.0)",
+    "repository": "https://github.com/kemitchell/spdx-ranges.js",
+    "publisher": "The Linux Foundation",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-ranges",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-ranges/LICENSE.md"
+  },
+  "spdx-satisfies@4.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kemitchell/spdx-satisfies.js",
+    "publisher": "Kyle E. Mitchell",
+    "email": "kyle@kemitchell.com",
+    "url": "https://kemitchell.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-satisfies",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/spdx-satisfies/LICENSE"
+  },
+  "stackback@0.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/shtylman/node-stackback",
+    "publisher": "Roman Shtylman",
+    "email": "shtylman@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/stackback",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/stackback/README.md"
+  },
+  "std-env@3.10.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/unjs/std-env",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/std-env",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/std-env/LICENCE"
+  },
+  "string-width@4.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/string-width",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/license"
+  },
+  "string-width@5.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/string-width",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width/license"
+  },
+  "strip-ansi@6.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/strip-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/strip-ansi",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/string-width-cjs/node_modules/strip-ansi/license"
+  },
+  "strip-ansi@7.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/strip-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-ansi",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-ansi/license"
+  },
+  "strip-literal@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/antfu/strip-literal",
+    "publisher": "Anthony Fu",
+    "email": "anthonyfu117@hotmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-literal",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/strip-literal/LICENSE"
+  },
+  "supports-color@5.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/supports-color",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/supports-color",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/chalk/node_modules/supports-color/license"
+  },
+  "supports-color@7.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/supports-color",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/supports-color",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/supports-color/license"
+  },
+  "supports-preserve-symlinks-flag@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/node-supports-preserve-symlinks-flag",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/supports-preserve-symlinks-flag",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/supports-preserve-symlinks-flag/LICENSE"
+  },
+  "symbol-tree@3.2.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/js-symbol-tree",
+    "publisher": "Joris van der Wel",
+    "email": "joris@jorisvanderwel.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/symbol-tree",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/symbol-tree/LICENSE"
+  },
+  "test-exclude@7.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/istanbuljs/test-exclude",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/test-exclude",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/test-exclude/LICENSE.txt"
+  },
+  "tinybench@2.9.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinybench",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinybench",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinybench/LICENSE"
+  },
+  "tinyexec@0.3.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinyexec",
+    "publisher": "James Garbutt",
+    "url": "https://github.com/43081j",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyexec",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyexec/LICENSE"
+  },
+  "tinyglobby@0.2.17": {
+    "licenses": "MIT",
+    "repository": "https://github.com/SuperchupuDev/tinyglobby",
+    "publisher": "Superchupu",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyglobby",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyglobby/LICENSE"
+  },
+  "tinypool@1.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinypool",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinypool",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinypool/LICENSE"
+  },
+  "tinyrainbow@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinyrainbow",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyrainbow",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyrainbow/LICENCE"
+  },
+  "tinyspy@4.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinyspy",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyspy",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tinyspy/LICENCE"
+  },
+  "tldts-core@6.1.86": {
+    "licenses": "MIT",
+    "repository": "https://github.com/remusao/tldts",
+    "publisher": "Rémi Berson",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tldts-core",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tldts-core/LICENSE"
+  },
+  "tldts@6.1.86": {
+    "licenses": "MIT",
+    "repository": "https://github.com/remusao/tldts",
+    "publisher": "Rémi Berson",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tldts",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tldts/LICENSE"
+  },
+  "tough-cookie@5.1.2": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/salesforce/tough-cookie",
+    "publisher": "Jeremy Stashewsky",
+    "email": "jstash@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tough-cookie",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tough-cookie/LICENSE"
+  },
+  "tr46@5.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/tr46",
+    "publisher": "Sebastian Mayr",
+    "email": "npm@smayr.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tr46",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/tr46/LICENSE.md"
+  },
+  "treeify@1.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/notatestuser/treeify",
+    "publisher": "Luke Plaster",
+    "email": "notatestuser@gmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/treeify",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/treeify/LICENSE"
+  },
+  "typescript@5.9.3": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/microsoft/TypeScript",
+    "publisher": "Microsoft Corp.",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/typescript",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/typescript/LICENSE.txt"
+  },
+  "undici-types@8.9.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/undici-types",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/undici-types/LICENSE"
+  },
+  "update-browserslist-db@1.3.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/browserslist/update-db",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.es",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/update-browserslist-db",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/update-browserslist-db/LICENSE"
+  },
+  "util-extend@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/isaacs/util-extend",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/util-extend",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/util-extend/LICENSE"
+  },
+  "validate-npm-package-license@3.0.4": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/kemitchell/validate-npm-package-license.js",
+    "publisher": "Kyle E. Mitchell",
+    "email": "kyle@kemitchell.com",
+    "url": "https://kemitchell.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/validate-npm-package-license",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/validate-npm-package-license/LICENSE"
+  },
+  "vite-node@3.2.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "publisher": "Anthony Fu",
+    "email": "anthonyfu117@hotmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite-node",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite-node/LICENSE"
+  },
+  "vite@6.4.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitejs/vite",
+    "publisher": "Evan You",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@erp/web/node_modules/vite",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/@erp/web/node_modules/vite/LICENSE.md"
+  },
+  "vite@7.3.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitejs/vite",
+    "publisher": "Evan You",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vite/LICENSE.md"
+  },
+  "vitest@3.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "publisher": "Anthony Fu",
+    "email": "anthonyfu117@hotmail.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vitest",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/vitest/LICENSE.md"
+  },
+  "w3c-xmlserializer@5.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/w3c-xmlserializer",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/w3c-xmlserializer",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/w3c-xmlserializer/LICENSE.md"
+  },
+  "webidl-conversions@7.0.0": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/jsdom/webidl-conversions",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/webidl-conversions",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/webidl-conversions/LICENSE.md"
+  },
+  "whatwg-encoding@3.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/whatwg-encoding",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-encoding",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-encoding/LICENSE.txt"
+  },
+  "whatwg-mimetype@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/whatwg-mimetype",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-mimetype",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-mimetype/LICENSE.txt"
+  },
+  "whatwg-url@14.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/whatwg-url",
+    "publisher": "Sebastian Mayr",
+    "email": "github@smayr.name",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-url",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/whatwg-url/LICENSE.txt"
+  },
+  "which@2.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-which",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/which",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/which/LICENSE"
+  },
+  "why-is-node-running@2.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mafintosh/why-is-node-running",
+    "publisher": "Mathias Buus",
+    "url": "@mafintosh",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/why-is-node-running",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/why-is-node-running/LICENSE"
+  },
+  "wrap-ansi@7.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/wrap-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi-cjs",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi-cjs/license"
+  },
+  "wrap-ansi@8.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/wrap-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrap-ansi/license"
+  },
+  "wrappy@1.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/wrappy",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrappy",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/wrappy/LICENSE"
+  },
+  "ws@8.23.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/websockets/ws",
+    "publisher": "Einar Otto Stangvik",
+    "email": "einaros@gmail.com",
+    "url": "http://2x.io",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ws",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/ws/LICENSE"
+  },
+  "xml-name-validator@5.0.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/jsdom/xml-name-validator",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/xml-name-validator",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/xml-name-validator/LICENSE.txt"
+  },
+  "xmlchars@2.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lddubeau/xmlchars",
+    "publisher": "Louis-Dominique Dubeau",
+    "email": "ldd@lddubeau.com",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/xmlchars",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/xmlchars/LICENSE"
+  },
+  "yallist@3.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/yallist",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/yallist",
+    "licenseFile": "/media/rafaelejosi/Dados/repos/site-GestaoEducacional/node_modules/yallist/LICENSE"
+  }
+}

@@ -10,7 +10,14 @@ Interface de fundação: `npm run setup`, `npm run doctor`, `npm run verify` (Py
 
 Comandos identificados nos manifests: `npm ci`; `npm run typecheck` (inclui build); `npm test` (Vitest com cobertura no workspace web); `npm run dev -w @erp/web`; `npm run build -w @erp/web`.
 
-Use dados sintéticos e ambiente autorizado. Consulte a configuração real, o workflow `.github/workflows/gates.yml` e os resultados do CI do commit antes de declarar PASS. Não existe comprovação de onboarding limpo neste documento.
+Use dados sintéticos e ambiente autorizado. Consulte a configuração real, os workflows `.github/workflows/ci-pr.yml` (jobs independentes com IDs estáveis de `config/ci-jobs.json` + gate agregador `quality-gate`), `ci-nightly.yml` (mutation + full audit) e `ci-release.yml` (manifest de evidência, sem deploy), e os resultados do CI do commit antes de declarar PASS. Não existe comprovação de onboarding limpo neste documento.
+
+### CI (pipelines)
+
+- **PR/push (`ci-pr`)**: `setup-doctor`, `lint-format` (Biome), `typecheck`, `unit-coverage` (100×4 + relatório obrigatório), `web-build`, `kit-validate`, `gpg-verify` (commits assinados), `secret-scan` (gitleaks), `sast-codeql`, `dependency-audit`, `sbom-licenses` (CycloneDX + allowlist em `config/licenses/`), `quality-gate` (agregador — cada job deve reportar `result-*.json` com status `pass`).
+- **Nightly (`ci-nightly`)**: `mutation-score` (Stryker break 95 em `apps/web`) e `full-audit`.
+- **Release (`ci-release`)**: `release-build` → `release-manifest` (SHA-256 dos inputs + dist) → `release-verify` → `release-gate`. **Sem deploy.**
+- Actions fixadas por SHA em `.github/ACTIONS.lock.json` (`scripts/verify-action-pins.mjs` valida).
 
 Referência visual DRAFT: [Figma — Developer handoff](https://www.figma.com/design/0cdOykyAtBsSdtayWGt9cF?node-id=11-299). Proposta de governança [Three Contracts Standard — PR #1](https://github.com/kidev-tec/api-GestaoEducacional/pull/1), não aprovada automaticamente.
 

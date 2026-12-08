@@ -1,0 +1,164 @@
+name: ci-release
+# Pipeline de release (SEM deploy — merge/deploy é humano).
+# Gerar manifest de evidência (sha dos inputs + dist), verificar e agregar.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Ref a liberar (default: branch do dispatch)"
+        required: false
+        default: ""
+
+concurrency:
+  group: ci-release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  release-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - name: doctor + typecheck/build + tests
+        run: npm run verify
+      - name: report
+        run: node scripts/report-result.mjs release-build
+      - name: upload result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: result-release-build-${{ github.run_id }}
+          path: results/release-build.json
+          if-no-files-found: error
+
+  release-manifest:
+    needs: release-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm --prefix apps/web run build
+      - name: manifest de evidência (sha dos inputs + dist)
+        run: node scripts/release-manifest.mjs
+      - name: SBOM do release (D-13)
+        run: npx --yes @cyclonedx/cyclonedx-npm --output-file sbom.cdx.json
+      - name: report
+        run: node scripts/report-result.mjs release-manifest
+      - name: upload result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: result-release-manifest-${{ github.run_id }}
+          path: results/release-manifest.json
+          if-no-files-found: error
+      - name: upload release manifest + SBOM
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: release-${{ github.run_id }}
+          path: |
+            release/release-manifest.json
+            sbom.cdx.json
+          if-no-files-found: error
+
+  release-verify:
+    needs: release-manifest
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm --prefix apps/web run build
+      - name: baixa manifest gerado em release-manifest
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: release-${{ github.run_id }}
+          path: downloaded
+      - name: instala manifest baixado
+        run: mkdir -p release && cp downloaded/release-manifest.json release/
+      - name: verify-release (SHA-256 dos inputs + dist)
+        run: node scripts/verify-release.mjs
+      - name: report
+        run: node scripts/report-result.mjs release-verify
+      - name: upload result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: result-release-verify-${{ github.run_id }}
+          path: results/release-verify.json
+          if-no-files-found: error
+
+  release-gate:
+    needs: [release-build, release-manifest, release-verify]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: falha explicitamente se qualquer job dependente falhou
+        # toJSON(needs) é gerado pelo runner (não texto livre do usuário) — seguro em run:
+        run: |
+          FAILED=$(echo '${{ toJSON(needs) }}' | jq -r '[to_entries[] | select(.value.result != "success") | .key] | join(", ")')
+          if [ -n "$FAILED" ]; then
+            echo "FAIL: jobs dependentes não verdes: $FAILED"
+            exit 1
+          fi
+      - name: baixa results
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: result-*
+          merge-multiple: true
+          path: results
+      - name: valida jobs de release (config/ci-jobs.json releaseJobs)
+        run: |
+          EXPECTED=$(jq -r '.releaseJobs[]' config/ci-jobs.json)
+          MISSING=0
+          for job in $EXPECTED; do
+            if [ ! -f "results/$job.json" ]; then
+              echo "FAIL: result ausente: $job"
+              MISSING=1
+            fi
+          done
+          [ "$MISSING" -eq 0 ] || exit 1
+          echo "PASS: todos os releaseJobs presentes"
+      - name: step summary
+        if: always()
+        run: |
+          {
+            echo "## ci-release"
+            for f in results/release-*.json; do [ -f "$f" ] && cat "$f"; done
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: upload gate results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: release-gate-results-${{ github.run_id }}
+          path: results/
+          if-no-files-found: error
