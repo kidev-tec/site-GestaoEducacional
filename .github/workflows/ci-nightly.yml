@@ -95,6 +95,6 @@ jobs:
         run: |
           {
             echo "## ci-nightly"
-            ls results/ | sed 's/^/- /'
+            find results/ -type f -printf '%P\n' | sort | sed 's/^/- /'
             cat results/*.json | jq -c '.' || true
           } >> "$GITHUB_STEP_SUMMARY"
