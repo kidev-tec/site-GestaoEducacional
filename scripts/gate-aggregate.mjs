@@ -11,6 +11,8 @@ import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const jobs = JSON.parse(readFileSync(join(root, 'config/ci-jobs.json'), 'utf8'))
+// o próprio job agregador não pode exigir result de si mesmo (não existe antes de rodar)
+const canonical = jobs.jobs.filter((j) => j !== 'quality-gate')
 const resultsDir = join(root, 'results')
 
 const results = {}
@@ -22,7 +24,7 @@ if (existsSync(resultsDir)) {
   }
 }
 
-const rows = jobs.jobs.map((job) => ({ job, status: results[job]?.status ?? 'missing' }))
+const rows = canonical.map((job) => ({ job, status: results[job]?.status ?? 'missing' }))
 const failures = rows.filter((r) => r.status !== 'pass')
 const ok = failures.length === 0
 
