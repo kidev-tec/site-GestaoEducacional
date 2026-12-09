@@ -1,5 +1,5 @@
 /** Hooks de dados (RF-013/014/016): estados loading/erro/vazio explícitos. */
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { ApiError, getV1AuditCount, getV1LedgerBalance } from '../api-client/client'
 import { humanError } from '../lib/domain'
 
@@ -20,11 +20,15 @@ export function useAsync<T>(fn: () => Promise<T>): {
 } {
   const [state, setState] = useState<AsyncState<T>>({ status: 'loading' })
   const [_attempt, setAttempt] = useState(0)
+  // fn por REF: identidade nova a cada render NÃO refire o effect (loop infinito
+  // de fetch → OOM). Refetch só via reload (attempt) — fn capturado é sempre o último.
+  const fnRef = useRef(fn)
+  fnRef.current = fn
 
   useEffect(() => {
     let cancelled = false
     setState({ status: 'loading' })
-    fn().then(
+    fnRef.current().then(
       (data) => {
         if (!cancelled) setState({ status: 'ok', data })
       },
@@ -35,8 +39,7 @@ export function useAsync<T>(fn: () => Promise<T>): {
     return () => {
       cancelled = true
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fn])
+  }, [_attempt])
 
   const reload = useCallback(() => setAttempt((a) => a + 1), [])
   return { state, reload }

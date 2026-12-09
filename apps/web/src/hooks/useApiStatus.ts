@@ -40,7 +40,8 @@ export function useApiStatus(): {
       cancelled = true
       clearInterval(timer)
     }
-  }, [])
+    // _attempt nas deps: retry() e o poll periódico (interval) re-executam a checagem
+  }, [_attempt])
 
   const retry = useCallback(() => setAttempt((a) => a + 1), [])
 
