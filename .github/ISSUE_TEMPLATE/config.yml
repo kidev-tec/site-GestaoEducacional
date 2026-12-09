@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribuição
+    url: https://github.com/kidev-tec/site-GestaoEducacional/blob/main/.github/CONTRIBUTING.md
+    about: Como contribuir (setup, fluxo de branch, commits assinados, gates)
+  - name: Segurança
+    url: https://github.com/kidev-tec/site-GestaoEducacional/blob/main/.github/SECURITY.md
+    about: Vulnerabilidades — canal privado (Private Vulnerability Reporting), nunca issues públicas
+  - name: Suporte
+    url: https://github.com/kidev-tec/site-GestaoEducacional/blob/main/.github/SUPPORT.md
+    about: Dúvidas e navegação pela documentação

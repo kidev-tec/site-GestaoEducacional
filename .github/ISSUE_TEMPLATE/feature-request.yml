@@ -1,0 +1,51 @@
+name: Requisição de feature
+description: Nova funcionalidade ou melhoria.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema a resolver
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: false
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências
+    validations:
+      required: false
+  - type: input
+    id: refs
+    attributes:
+      label: Referências
+      description: Card ID / Spec ID / Figma node ID / OpenAPI operationId (se houver).
+    validations:
+      required: false
+  - type: dropdown
+    id: risco
+    attributes:
+      label: Risco
+      options:
+        - low
+        - medium
+        - high
+    validations:
+      required: true
