@@ -25,6 +25,7 @@ export function useAsync<T>(fn: () => Promise<T>): {
   const fnRef = useRef(fn)
   fnRef.current = fn
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: _attempt não é lido no corpo — é o TRIGGER de reload()
   useEffect(() => {
     let cancelled = false
     setState({ status: 'loading' })

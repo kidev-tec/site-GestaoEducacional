@@ -19,6 +19,7 @@ export function useApiStatus(): {
   const [checking, setChecking] = useState(true)
   const [_attempt, setAttempt] = useState(0)
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: _attempt não é lido no corpo — é o TRIGGER de refetch (retry/poll)
   useEffect(() => {
     let cancelled = false
     setChecking(true)
