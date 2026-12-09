@@ -3,9 +3,9 @@ name: ci-pr
 # actions por SHA (.github/ACTIONS.lock.json), permissions mínimas, npm ci sem fallback.
 on:
   push:
-    branches: [main, staging, "docs/**", "feat/**", "fix/**"]
+    branches: [main, staging, staging-local, "docs/**", "feat/**", "fix/**"]
   pull_request:
-    branches: [main, staging]
+    branches: [main, staging, staging-local]
 
 concurrency:
   group: ci-pr-${{ github.ref }}
@@ -14,6 +14,9 @@ concurrency:
 permissions: {}
 
 env:
+  # R9 — artifacts nomeados com run_id (não shortsha): run_id é único por execução,
+  # evita colisão de nome entre re-runs do mesmo SHA (upload-artifact rejeita
+  # colisão; run_id sempre distingue). Shortsha fica para leitura humana nos logs.
   SHORT_SHA: ${{ github.sha }}
 
 jobs:
@@ -33,6 +36,9 @@ jobs:
         run: npm ci
       - name: doctor (JSON)
         run: npm run doctor
+      # D-4 — valida pins de actions por SHA contra ACTIONS.lock.json (63/63 no head)
+      - name: verify-action-pins (D-4)
+        run: node scripts/verify-action-pins.mjs
       - name: report
         run: node scripts/report-result.mjs setup-doctor
       - name: upload result
@@ -95,7 +101,8 @@ jobs:
 
   unit-coverage:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # D-6 — tabela de timeouts: unit-coverage 25min (margem sobre ~18min reais)
+    timeout-minutes: 25
     permissions:
       contents: read
     steps:

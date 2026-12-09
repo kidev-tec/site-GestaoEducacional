@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * D-14/D-2 — Gate agregador (quality-gate). Lê results/*.json baixados do run,
- * valida contra config/ci-jobs.json: cada job canônico deve ter exatamente um
- * result com status "pass". Faltou, sobrou ou falhou = FALHA (generaliza Req 14).
+ * valida contra config/ci-jobs.json: cada job CANÔNICO deve ter exatamente um
+ * result com status "pass" — faltou ou não-pass = FALHA (generaliza Req 14).
+ * Results extras (fora do canônico) são ignorados, não falham o gate.
  * Saída: results/gate-summary.json + resumo humano no stdout.
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'

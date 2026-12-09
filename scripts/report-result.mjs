@@ -16,7 +16,13 @@ if (!jobId) {
   console.error('uso: report-result.mjs <job-id> [pass|fail|skip]')
   process.exit(2)
 }
-const status = statusArg === 'fail' || statusArg === 'skip' ? statusArg : 'pass'
+// R5 — status inválido é ERRO, não coerção para "pass"
+const VALID_STATUS = ['pass', 'fail', 'skip']
+if (statusArg !== undefined && !VALID_STATUS.includes(statusArg)) {
+  console.error(`status inválido: ${statusArg} (válido: ${VALID_STATUS.join('|')})`)
+  process.exit(2)
+}
+const status = statusArg ?? 'pass'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const repo = process.env.GITHUB_REPOSITORY ?? 'local'

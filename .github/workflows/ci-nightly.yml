@@ -14,7 +14,8 @@ permissions: {}
 jobs:
   mutation-score:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # D-6 — tabela de timeouts: mutation-score 120min (Stryker full é o job mais pesado)
+    timeout-minutes: 120
     permissions:
       contents: read
     steps:

@@ -2,6 +2,9 @@ name: ci-release
 # Pipeline de release (SEM deploy — merge/deploy é humano).
 # Gerar manifest de evidência (sha dos inputs + dist), verificar e agregar.
 on:
+  # R7 — release evidenciada por tag semver (dispatch manual continua valendo)
+  push:
+    tags: ["v*"]
   workflow_dispatch:
     inputs:
       ref:
