@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "artifact": "FOUNDATION-FREEZE",
+  "repo": "kidev-tec/site-GestaoEducacional",
+  "generatedAt": "2026-12-10",
+  "status": "BASELINE_CANDIDATE",
+  "statusModel": {
+    "baselineCandidate": "Estrutura + evidências + CI verde no head atual do PR #1 (pós-reassinatura). Registrada, NÃO aprovada.",
+    "humanApproval": "PENDING — Ezequias revisa PR #1; Rafael decide merges.",
+    "integration": "BLOCKED — merge/deploy/branch-protection são ação humana."
+  },
+  "baseline": {
+    "pr": 1,
+    "sourceBranch": "docs/foundation-readiness",
+    "sourceHead": "3c31a3cab82d9e9b96d948857a9a3527b7a45f64",
+    "reconciliationBranch": "feat/f0-reconciliation",
+    "thresholds": "100x4 intactos; nenhum gate enfraquecido"
+  },
+  "evidence": {
+    "ciPrPullRequest": {
+      "runId": 48438456924,
+      "url": "https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48438456924",
+      "headSha": "3c31a3cab82d9e9b96d948857a9a3527b7a45f64",
+      "conclusion": "success"
+    },
+    "ciPrPush": {
+      "runId": 48438450058,
+      "url": "https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48438450058",
+      "headSha": "3c31a3cab82d9e9b96d948857a9a3527b7a45f64",
+      "conclusion": "success"
+    }
+  },
+  "f0Actions": {
+    "gatesYmlLegacyRemoved": "N/A — este repo não possui gates.yml legado",
+    "contextCreated": ["context/manifest.json", "context/foundation-readiness.md"],
+    "agentsMdPython3": "PENDING_HUMAN_CONSENT — agent-instruction file; edição preparada: linha 50 `python` -> `python3`"
+  },
+  "reviews": ["t_0605fb4b", "t_16783d3d", "t_8795f97a", "t_e1c033ae", "t_5068c812"],
+  "pendingHumanDecisions": [
+    {
+      "id": "DES-DEC-01",
+      "question": "Fonte canônica de tokens: DESIGN_TOKENS.json (documentado) vs tokens.css (runtime, repo site)",
+      "options": [
+        "A: json canônico, migrar css",
+        "B: css runtime autoridade, regenerar json",
+        "C: Figma variables fonte única (exige workspace comercial verificado)"
+      ],
+      "recommendationRecordedNotDecided": "B curto prazo; A como alvo de evolução. Decisão: Rafael.",
+      "owner": "Rafael Zendron"
+    }
+  ],
+  "declaredBlockers": [
+    "Aprovação humana do PR #1 por Ezequias",
+    "Branch protection em main/staging (ação humana)",
+    "DES-DEC-01 sem decisão",
+    "Consentimento p/ escrita em AGENTS.md (agent-instruction file)"
+  ],
+  "rules": [
+    "Sem merge/deploy/proteção por agentes",
+    "Thresholds 100x4 intactos",
+    "Agenva e site-kidev fora de escopo"
+  ],
+  "manifestStatus": {
+    "manifest": "CANDIDATE (schema enum)",
+    "freezeArtifact": "BASELINE_CANDIDATE"
+  }
+}
