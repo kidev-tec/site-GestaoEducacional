@@ -7,12 +7,12 @@
 
 ## Estado real (comprovado por execução — SPEC D-18)
 
-| Item | Estado | Evidência |
-|---|---|---|
-| Lane PR `ci-pr.yml` (12 jobs + agregador) | READY | runs [48249345803](https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48249345803) + [48249338592](https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48249338592) no head `844a3d5` — 25/25 checks PASS; paridade vs `gates.yml` legado provada nos reruns QA 26/26 (head `61b7e17`) |
-| `gates.yml` legado | REMOVIDO | commit `844a3d5` (PLAN T9) — paridade provada **antes** da remoção |
-| Cobertura 100×4 (`functions: 100` adicionado) | READY | artifact coverage-summary do run 48226785688, verificação independente (review t_0ff09515) |
-| Lanes nightly (`mutation-score`, `full-audit`) e release | NOT_VERIFIED | definidas em `config/ci-jobs.json`; 0 runs (schedule 03:00 UTC ainda não disparou) |
+| Item                                                     | Estado       | Evidência                                                                                                                                                                                                                                                                                                         |
+| -------------------------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lane PR `ci-pr.yml` (12 jobs + agregador)                | READY        | runs [48249345803](https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48249345803) + [48249338592](https://github.com/kidev-tec/site-GestaoEducacional/actions/runs/48249338592) no head `844a3d5` — 25/25 checks PASS; paridade vs `gates.yml` legado provada nos reruns QA 26/26 (head `61b7e17`) |
+| `gates.yml` legado                                       | REMOVIDO     | commit `844a3d5` (PLAN T9) — paridade provada **antes** da remoção                                                                                                                                                                                                                                                |
+| Cobertura 100×4 (`functions: 100` adicionado)            | READY        | artifact coverage-summary do run 48226785688, verificação independente (review t_0ff09515)                                                                                                                                                                                                                        |
+| Lanes nightly (`mutation-score`, `full-audit`) e release | NOT_VERIFIED | definidas em `config/ci-jobs.json`; 0 runs (schedule 03:00 UTC ainda não disparou)                                                                                                                                                                                                                                |
 
 **Jobs da lane PR (IDs estáveis — renomear job = quebrar required check):**
 `setup-doctor` (npm ci + doctor + `verify-action-pins` D-4) · `lint-format` (Biome `ci --error-on-warnings`) ·
