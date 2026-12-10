@@ -1,0 +1,19 @@
+{
+  "allow": [
+    "MIT",
+    "Apache-2.0",
+    "ISC",
+    "0BSD",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "CC0-1.0",
+    "Unlicense",
+    "MIT OR Apache-2.0",
+    "MIT-0",
+    "BlueOak-1.0.0",
+    "CC-BY-4.0",
+    "CC-BY-3.0",
+    "(MIT AND CC-BY-3.0)",
+    "UNLICENSED"
+  ]
+}

@@ -1,6 +1,6 @@
 # AGENTS.md — Constituição dos agentes do ERP Educacional
 
-Leia primeiro este arquivo. Este repositório contém instruções e backlog; **não assuma que há aplicação executável**.
+Leia primeiro este arquivo. Este repositório contém código implementado em evolução. Frontend React/Vite/TypeScript com pacote de tokens e snapshot OpenAPI. Não confunda implementação com prontidão comercial.
 
 ## Missão
 
@@ -49,9 +49,13 @@ Conventional Commits (`feat(finance): ...`), PR pequeno, descrição em PT-BR, l
 
 `python scripts/validate_kit.py`
 
-**Build/test/lint da aplicação:** não definidos até seleção formal do stack; registrar `NOT RUN` quando inexistentes.
+**Comandos confirmados nos manifests (Node 22):** `npm ci`; `npm run typecheck` (inclui build); `npm test` (Vitest com cobertura no workspace web); `npm run dev -w @erp/web`; `npm run build -w @erp/web`. Registrar NOT RUN quando um comando não existir ou não for executado. Não declarar gates aprovados sem evidência.
 
 ## Contexto canônico
+
+Interface local: `npm run setup`, `npm run doctor`, `npm run verify`. A verificação cobre os comandos locais documentados, não todos os gates comerciais. Fonte canônica cross-repo DRAFT: https://github.com/kidev-tec/api-GestaoEducacional/blob/docs/three-contracts-v0.1/context/manifest.json. Consulte o manifesto e o PR da API para decisões e evidências; não replique o conteúdo.
+
+[Figma — Developer handoff](https://www.figma.com/design/0cdOykyAtBsSdtayWGt9cF?node-id=11-299) e [Three Contracts Standard — PR #1](https://github.com/kidev-tec/api-GestaoEducacional/pull/1) são propostas DRAFT, não autorização de implementação. Reconciliar divergências antes de aprovar.
 
 `ARCHITECTURE.md` (contrato estrutural) e `DESIGN.md` (contrato de experiência) devem ser lidos antes de modificar código ou UI. Ambos estão `DRAFT`; ADRs e specs `APPROVED` prevalecem sobre propostas conflitantes, conforme a hierarquia acima.
 

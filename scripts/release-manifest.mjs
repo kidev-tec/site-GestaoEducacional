@@ -1,51 +1,73 @@
+#!/usr/bin/env node
 /**
- * G8 (RF-024) — Gera apps/desktop/release/release-manifest.json com
- * nome, bytes e SHA-256 de cada artefato. Uso:
- *   node scripts/release-manifest.mjs
+ * Release de evidência (site) — Gera release/release-manifest.json com
+ * SHA-256 dos inputs do release: package.json, package-lock.json,
+ * apps/web/package.json, apps/web/vite.config.ts e apps/web/dist/**
+ * (após build). Uso:
+ *   npm --prefix apps/web run build && node scripts/release-manifest.mjs
+ * Sem deploy: o manifest prova o que entrou no build (D-15 — evidência por SHA).
  */
-import { createHash } from 'node:crypto';
-import { readdirSync, statSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
+import { dirname, join, relative } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const RELEASE_DIR = new URL('../apps/desktop/release/', import.meta.url).pathname;
-const ARTIFACT_EXTS = ['.AppImage', '.deb', '.exe', '.dmg', '.snap', '.rpm'];
-const EXCLUDE = ['release-manifest.json', 'builder-debug.yml', 'builder-effective-config.yaml'];
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const RELEASE_DIR = join(root, 'release')
+const INPUT_FILES = [
+  'package.json',
+  'package-lock.json',
+  'apps/web/package.json',
+  'apps/web/vite.config.ts',
+]
+const DIST_DIR = join(root, 'apps/web', 'dist')
 
 function sha256(file) {
-  return createHash('sha256').update(statSync(file) ? readAll(file) : '').digest('hex');
+  return createHash('sha256').update(readFileSync(file)).digest('hex')
 }
 
-import { readFileSync } from 'node:fs';
-function readAll(file) {
-  return readFileSync(file);
+const artifacts = []
+for (const rel of INPUT_FILES) {
+  const full = join(root, rel)
+  if (!existsSync(full)) {
+    console.error(`ERRO: input de release ausente: ${rel}`)
+    process.exit(1)
+  }
+  artifacts.push({ name: rel, bytes: statSync(full).size, sha256: sha256(full) })
 }
 
-const entries = [];
-for (const name of readdirSync(RELEASE_DIR)) {
-  if (EXCLUDE.includes(name)) continue;
-  if (!ARTIFACT_EXTS.some((ext) => name.endsWith(ext))) continue;
-  const full = join(RELEASE_DIR, name);
-  const st = statSync(full);
-  entries.push({
-    name,
-    bytes: st.size,
-    sha256: createHash('sha256').update(readAll(full)).digest('hex'),
-  });
+if (!existsSync(DIST_DIR)) {
+  console.error(
+    'ERRO: apps/web/dist ausente — rode o build antes (npm --prefix apps/web run build)',
+  )
+  process.exit(1)
 }
-
-if (entries.length === 0) {
-  console.error('ERRO: nenhum artefato em', RELEASE_DIR);
-  process.exit(1);
+const walk = (dir) => {
+  for (const name of readdirSync(dir)) {
+    const full = join(dir, name)
+    if (statSync(full).isDirectory()) walk(full)
+    else
+      artifacts.push({
+        name: relative(root, full),
+        bytes: statSync(full).size,
+        sha256: sha256(full),
+      })
+  }
 }
+walk(DIST_DIR)
+artifacts.sort((a, b) => a.name.localeCompare(b.name))
 
+mkdirSync(RELEASE_DIR, { recursive: true })
 const manifest = {
+  schemaVersion: 1,
+  repo: 'site-GestaoEducacional',
+  kind: 'evidence',
   generatedAt: new Date().toISOString(),
-  version: '0.1.0',
-  artifacts: entries.sort((a, b) => a.name.localeCompare(b.name)),
-};
-
-writeFileSync(join(RELEASE_DIR, 'release-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-console.log(`manifest: ${entries.length} artefato(s)`);
-for (const e of manifest.artifacts) {
-  console.log(`  ${e.name}  ${(e.bytes / 1024 / 1024).toFixed(1)} MB  sha256=${e.sha256.slice(0, 16)}…`);
+  sha: process.env.GITHUB_SHA ?? 'local',
+  runUrl: process.env.GITHUB_RUN_ID
+    ? `https://github.com/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`
+    : null,
+  artifacts,
 }
+writeFileSync(join(RELEASE_DIR, 'release-manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`)
+console.log(`release-manifest.json: ${artifacts.length} artefatos de evidência (inputs + dist)`)

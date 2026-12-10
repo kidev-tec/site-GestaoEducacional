@@ -37,19 +37,19 @@ A campanha pode falar em receita e ingredientes. Na interface diária, priorizar
 
 ## Cinco pilares, cinco significados
 
-| Pilar | Cor de marca | Expressão na experiência |
-|---|---|---|
-| Organização | Navy `#14243A` | estrutura e navegação |
-| Pessoas | Teal `#0F8E98` | relações e ações |
-| Inteligência | Violet `#6254C7` | insights explicáveis |
-| Crescimento | Green `#2A986E` | metas e progresso |
-| Resultados | Gold `#C19B55` | marcos especiais, uso parcimonioso |
+| Pilar        | Cor de marca     | Expressão na experiência           |
+| ------------ | ---------------- | ---------------------------------- |
+| Organização  | Navy `#14243A`   | estrutura e navegação              |
+| Pessoas      | Teal `#0F8E98`   | relações e ações                   |
+| Inteligência | Violet `#6254C7` | insights explicáveis               |
+| Crescimento  | Green `#2A986E`  | metas e progresso                  |
+| Resultados   | Gold `#C19B55`   | marcos especiais, uso parcimonioso |
 
 **Contraste:** essas cores de marca são para identidade e gráficos; texto e controles devem usar variantes semânticas acessíveis de `DESIGN_TOKENS.json`.
 
 ## Identidade original: obrigação dos agentes
 
-Proibido copiar logotipo, marca, ícones, ilustrações, layouts distinguíveis ou textos exclusivos da F10/Hermes. Auditor de UX deve identificar familiaridade de *jornada*, não semelhança gráfica. Toda nova tela deve demonstrar propósito, público, estado, acessibilidade, tokens e métrica de tarefa.
+Proibido copiar logotipo, marca, ícones, ilustrações, layouts distinguíveis ou textos exclusivos da F10/Hermes. Auditor de UX deve identificar familiaridade de _jornada_, não semelhança gráfica. Toda nova tela deve demonstrar propósito, público, estado, acessibilidade, tokens e métrica de tarefa.
 
 ## Critérios de aprovação
 

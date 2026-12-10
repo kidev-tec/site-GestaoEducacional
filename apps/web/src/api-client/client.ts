@@ -2,13 +2,12 @@
 /* eslint-disable */
 export interface ApiConfig {
   baseUrl: string;
-  getTenantId: () => string;
+  getTenantId?: () => string;
   getAccessToken: () => string;
 }
 
 let config: ApiConfig = {
   baseUrl: import.meta.env?.VITE_API_URL ?? 'http://localhost:3000',
-  getTenantId: () => localStorage.getItem('erp-tenant') ?? '',
   getAccessToken: () => localStorage.getItem('erp-access-token') ?? '',
 };
 

@@ -5,20 +5,22 @@ Primeira release com entregável desktop instalável. ERP SaaS multi-tenant
 
 ## Instaladores
 
-| Artefato | Plataforma | Tamanho | SHA-256 (prefixo) |
-|---|---|---|---|
-| `ERP Platform-0.1.0.AppImage` | Linux (portátil) | 120,0 MB | `08eff5b619c5306e…` |
-| `erp-desktop_0.1.0_amd64.deb` | Debian/Ubuntu/Mint | 96,5 MB | `5c29b365f4bb0675…` |
-| `ERP-Platform-Setup-0.1.0.exe` | Windows 10/11 | 115,7 MB | `df0fd3fdb3c5e5be…` |
+| Artefato                       | Plataforma         | Tamanho  | SHA-256 (prefixo)   |
+| ------------------------------ | ------------------ | -------- | ------------------- |
+| `ERP Platform-0.1.0.AppImage`  | Linux (portátil)   | 120,0 MB | `08eff5b619c5306e…` |
+| `erp-desktop_0.1.0_amd64.deb`  | Debian/Ubuntu/Mint | 96,5 MB  | `5c29b365f4bb0675…` |
+| `ERP-Platform-Setup-0.1.0.exe` | Windows 10/11      | 115,7 MB | `df0fd3fdb3c5e5be…` |
 
 Manifesto completo: `apps/desktop/release/release-manifest.json`.
 Verificação: `node scripts/verify-release.mjs` (confere SHA-256, tamanho,
 metadata deb, permissão de execução — sem internet).
 
 ### DMG macOS — NÃO gerado nesta release
+
 Build de DMG exige ferramentas exclusivas do macOS (`sips`/`hdiutil`).
 Config pronta no repo (`electron-builder.config.js`, target dmg universal
 x64+arm64, ícone 512). Para gerar num Mac:
+
 ```
 cd apps/desktop && npm ci && npm run build && npx electron-builder --mac dmg
 ```
@@ -28,6 +30,7 @@ Alternativa sem Mac próprio: GitHub Actions com runner `macos-latest`
 ## Instalação
 
 **Linux (deb):**
+
 ```
 sudo dpkg -i erp-desktop_0.1.0_amd64.deb
 # remover: sudo apt remove erp-desktop
@@ -35,6 +38,7 @@ sudo dpkg -i erp-desktop_0.1.0_amd64.deb
 Dependências: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6.
 
 **Linux (AppImage):**
+
 ```
 chmod +x "ERP Platform-0.1.0.AppImage"
 ./"ERP Platform-0.1.0.AppImage"

@@ -3,10 +3,10 @@
  * Estados: checking → online → offline (com retry). Acessível (role=status,
  * aria-live), sem fricção: banner fixo, diagnóstico humano quando offline.
  */
-import { useApiStatus } from '../hooks/useApiStatus';
+import { useApiStatus } from '../hooks/useApiStatus'
 
 export function DevBanner() {
-  const { status, endpoint, retry, checking } = useApiStatus();
+  const { status, endpoint, retry, checking } = useApiStatus()
 
   if (status === 'online') {
     return (
@@ -23,7 +23,7 @@ export function DevBanner() {
       >
         Modo Desenvolvimento local · endpoint {endpoint}
       </div>
-    );
+    )
   }
 
   return (
@@ -47,9 +47,9 @@ export function DevBanner() {
         <li>Verifique se a API está rodando em {endpoint}</li>
         <li>Verifique se o banco de dados local está ativo</li>
       </ul>
-      <button onClick={retry} disabled={checking} className="primary">
+      <button type="button" onClick={retry} disabled={checking} className="primary">
         {checking ? 'Verificando…' : 'Tentar de novo'}
       </button>
     </div>
-  );
+  )
 }

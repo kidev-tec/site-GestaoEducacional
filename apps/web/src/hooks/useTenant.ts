@@ -1,47 +1,47 @@
 /** Hook de tenant (RF-015): persistido em localStorage, alimenta o client. */
-import { useState, useCallback } from 'react';
-import { TENANTS, TENANT_STORAGE_KEY } from '../lib/domain';
-import { configureApi } from '../api-client/client';
+import { useCallback, useState } from 'react'
+import { configureApi } from '../api-client/client'
+import { TENANT_STORAGE_KEY, TENANTS } from '../lib/domain'
 
 /** Resolve o tenant inicial a partir do storage; inválido → default. */
 export const initialTenant = (): string => {
-  const stored = localStorage.getItem(TENANT_STORAGE_KEY);
-  return TENANTS.includes(stored as (typeof TENANTS)[number]) ? (stored as string) : TENANTS[0];
-};
+  const stored = localStorage.getItem(TENANT_STORAGE_KEY)
+  return TENANTS.includes(stored as (typeof TENANTS)[number]) ? (stored as string) : TENANTS[0]
+}
 
 /** Estado do tenant atualmente sincronizado com o client (fonte única p/ as arrows do getTenantId). */
-let currentTenant = initialTenant();
+let currentTenant = initialTenant()
 
 function tenantProvider(): string {
-  return currentTenant;
+  return currentTenant
 }
 
 function applyTenant(t: string): void {
-  currentTenant = t;
-  localStorage.setItem(TENANT_STORAGE_KEY, t);
-  configureApi({ getTenantId: tenantProvider });
+  currentTenant = t
+  localStorage.setItem(TENANT_STORAGE_KEY, t)
+  configureApi({ getTenantId: tenantProvider })
 }
 
 export function useTenant(): {
-  tenant: string;
-  setTenant: (t: string) => void;
+  tenant: string
+  setTenant: (t: string) => void
 } {
-  const [tenant, setTenantState] = useState<string>(currentTenant);
+  const [tenant, setTenantState] = useState<string>(currentTenant)
 
   const setTenant = useCallback((t: string) => {
-    applyTenant(t);
-    setTenantState(t);
-  }, []);
+    applyTenant(t)
+    setTenantState(t)
+  }, [])
 
   // garante client sincronizado no primeiro render
-  if (configNeedsSync(tenant)) applyTenant(tenant);
+  if (configNeedsSync(tenant)) applyTenant(tenant)
 
-  return { tenant, setTenant };
+  return { tenant, setTenant }
 }
 
-let syncedWith: string | null = null;
+let syncedWith: string | null = null
 function configNeedsSync(tenant: string): boolean {
-  if (syncedWith === tenant) return false;
-  syncedWith = tenant;
-  return true;
+  if (syncedWith === tenant) return false
+  syncedWith = tenant
+  return true
 }

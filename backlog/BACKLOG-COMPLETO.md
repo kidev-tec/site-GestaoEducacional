@@ -26,23 +26,23 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 
 ## Módulos comerciais propostos
 
-| Camada | Módulos | Política |
-| --- | --- | --- |
-| Base obrigatória | Identity, Multi-tenant, Cadastros mestres, Auditoria, Integrações e Exportação | Incluída em qualquer plano; não é uma camada de upsell de segurança |
-| Núcleo educacional | Secretaria/Matrículas, CRM, Financeiro, Acadêmico/Pedagógico | Licenciados por módulo, com dependências transparentes |
-| Complementos | Comunicação, Portais/PWA, AVA, BI, Automações, IA, Franquias/Multiunidade | Adicionáveis conforme maturidade da instituição |
-| Comercialização | Assinatura por unidade e faixas de uso/assentos, sem surpresas | Valores a validar com a pesquisa de mercado |
+| Camada             | Módulos                                                                        | Política                                                            |
+| ------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| Base obrigatória   | Identity, Multi-tenant, Cadastros mestres, Auditoria, Integrações e Exportação | Incluída em qualquer plano; não é uma camada de upsell de segurança |
+| Núcleo educacional | Secretaria/Matrículas, CRM, Financeiro, Acadêmico/Pedagógico                   | Licenciados por módulo, com dependências transparentes              |
+| Complementos       | Comunicação, Portais/PWA, AVA, BI, Automações, IA, Franquias/Multiunidade      | Adicionáveis conforme maturidade da instituição                     |
+| Comercialização    | Assinatura por unidade e faixas de uso/assentos, sem surpresas                 | Valores a validar com a pesquisa de mercado                         |
 
 ## Estratégia de entrega e gates
 
-| Gate | Condição objetiva | Libera |
-| --- | --- | --- |
-| G0 Descoberta | Alvo Hermes identificado, autorização REA, baseline de tarefas e MVP aceito | Prototipagem |
-| G1 Design | Design system, 5 tarefas testadas, arquitetura e threat model revisados | Construção core |
-| G2 Core | Isolamento multi-tenant testado, autenticação, trilha de auditoria e CI | Módulos MVP |
-| G3 Transação | Lead→matrícula→contrato→cobrança e acadêmico, com conciliação e teste negativo | Piloto |
-| G4 Piloto | UAT com cliente, restauração e rollback ensaiados, sem vulnerabilidades críticas | Produção controlada |
-| G5 Escala | SLO acordado observado e gestão operacional validada | Novos tenants e add-ons |
+| Gate          | Condição objetiva                                                                | Libera                  |
+| ------------- | -------------------------------------------------------------------------------- | ----------------------- |
+| G0 Descoberta | Alvo Hermes identificado, autorização REA, baseline de tarefas e MVP aceito      | Prototipagem            |
+| G1 Design     | Design system, 5 tarefas testadas, arquitetura e threat model revisados          | Construção core         |
+| G2 Core       | Isolamento multi-tenant testado, autenticação, trilha de auditoria e CI          | Módulos MVP             |
+| G3 Transação  | Lead→matrícula→contrato→cobrança e acadêmico, com conciliação e teste negativo   | Piloto                  |
+| G4 Piloto     | UAT com cliente, restauração e rollback ensaiados, sem vulnerabilidades críticas | Produção controlada     |
+| G5 Escala     | SLO acordado observado e gestão operacional validada                             | Novos tenants e add-ons |
 
 ## Definition of Done obrigatória para cada card
 
@@ -70,7 +70,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 
 ## Catálogo de cards
 
-
 ## E00 — Estratégia, benchmarking e escopo (6 cards)
 
 ### E00-01 · Definir ICP e segmentos educacionais
@@ -80,6 +79,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Entrevistar clientes de cursos livres, idiomas e escolas técnicas, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Entrevistar clientes de cursos livres, idiomas e escolas técnicas.
 - [ ] Segmentar por operação e número de unidades.
 - [ ] Documentar restrições do piloto.
@@ -95,6 +95,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Observar processos de secretaria, comercial, financeiro e docência, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Observar processos de secretaria, comercial, financeiro e docência.
 - [ ] Medir passos, erros e tempos.
 - [ ] Listar eventos e exceções.
@@ -110,6 +111,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Registrar funcionalidades públicas da f10, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Registrar funcionalidades públicas da f10.
 - [ ] Comparar padrões sap, oracle e dynamics por dimensão.
 - [ ] Separar evidência de hipótese.
@@ -125,6 +127,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Priorizar problemas repetitivos, retrabalho e governança, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Priorizar problemas repetitivos, retrabalho e governança.
 - [ ] Propor centro de ações, busca universal e automação.
 - [ ] Validar ganhos esperados.
@@ -140,6 +143,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir time-to-value, tempo de matrícula, inadimplência, sla e adoção, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Definir time-to-value, tempo de matrícula, inadimplência, sla e adoção.
 - [ ] Documentar fórmula e fonte.
 - [ ] Indicar linha de base.
@@ -155,6 +159,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Priorizar por valor, risco e dependência, entregando resultado verificável para produto.
 
 **Checklist**
+
 - [ ] Priorizar por valor, risco e dependência.
 - [ ] Fechar módulos mínimos para primeira escola.
 - [ ] Aprovar exclusões e mapa de riscos.
@@ -162,7 +167,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Escopo MVP e backlog por fase assinados pelo sponsor; nenhuma feature sem dono.
 
 **Evidência obrigatória:** `evidencias/E00-06.md` · **Referência:** SAP / Oracle / Dynamics 365
-
 
 ## E01 — Engenharia reversa com REA (10 cards)
 
@@ -173,6 +177,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Identificar aplicativo hermes exato, versão e relação com o erp, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Identificar aplicativo hermes exato, versão e relação com o erp.
 - [ ] Obter autorização e ambiente de teste.
 - [ ] Definir proibições de coleta e dados reais.
@@ -188,6 +193,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Instalar rea da fonte oficial com revisão do setup, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Instalar rea da fonte oficial com revisão do setup.
 - [ ] Configurar agente e verificar doctor.
 - [ ] Registrar versões e permissões.
@@ -203,6 +209,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Padronizar id da captura, data, versão, tela, papel e nível de certeza, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Padronizar id da captura, data, versão, tela, papel e nível de certeza.
 - [ ] Redigir dados pessoais.
 - [ ] Armazenar notas observadas separadas de inferências.
@@ -218,6 +225,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Navegar com perfis autorizados, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Navegar com perfis autorizados.
 - [ ] Mapear menu, páginas e controles.
 - [ ] Identificar permissões observáveis.
@@ -233,6 +241,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Executar cenários fictícios de lead, contato, proposta, aceite e matrícula, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Executar cenários fictícios de lead, contato, proposta, aceite e matrícula.
 - [ ] Registrar validações e estados.
 - [ ] Mapear erros.
@@ -248,6 +257,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Observar cadastro, relacionamento responsável/aluno, turma e documentos, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Observar cadastro, relacionamento responsável/aluno, turma e documentos.
 - [ ] Registrar campos e regras visíveis.
 - [ ] Comparar nomenclatura.
@@ -263,6 +273,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Usar cobranças fictícias, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Usar cobranças fictícias.
 - [ ] Observar geração, baixa, renegociação e estorno quando permitido.
 - [ ] Levantar dependências externas.
@@ -278,6 +289,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Simular cursos, horários, aulas, presença e avaliações, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Simular cursos, horários, aulas, presença e avaliações.
 - [ ] Documentar estados e permissões.
 - [ ] Registrar exceções.
@@ -293,6 +305,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Examinar documentação pública e tráfego próprio aprovado, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Examinar documentação pública e tráfego próprio aprovado.
 - [ ] Catalogar exportações e webhooks legítimos.
 - [ ] Não contornar controles.
@@ -308,6 +321,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Classificar cada função como observado, inferido ou desejado, entregando resultado verificável para pesquisa.
 
 **Checklist**
+
 - [ ] Classificar cada função como observado, inferido ou desejado.
 - [ ] Abstrair requisito sem copiar código, marca ou layout.
 - [ ] Apontar oportunidades de melhoria.
@@ -315,7 +329,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Documento de requisitos originais e matriz de rastreabilidade aprovado.
 
 **Evidência obrigatória:** `evidencias/E01-10.md` · **Referência:** REA / referência autorizada
-
 
 ## E02 — Design system e UX original (8 cards)
 
@@ -326,6 +339,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Identificar fricções por inspeção autorizada, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Identificar fricções por inspeção autorizada.
 - [ ] Medir cliques, carga cognitiva e erros.
 - [ ] Definir baseline.
@@ -341,6 +355,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Organizar menu por tarefa e perfil, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Organizar menu por tarefa e perfil.
 - [ ] Prever multiunidades e favoritos.
 - [ ] Validar com teste de árvore.
@@ -356,6 +371,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar marca provisória sem derivar trade dress da f10, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Criar marca provisória sem derivar trade dress da f10.
 - [ ] Definir light/dark, grid, tipografia e tokens semânticos.
 - [ ] Garantir contrastes.
@@ -371,6 +387,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Especificar tabela densa, filtros, formulário, wizard, modal, timeline e indicadores, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Especificar tabela densa, filtros, formulário, wizard, modal, timeline e indicadores.
 - [ ] Definir estados loading/empty/error.
 - [ ] Testes a11y.
@@ -386,6 +403,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear pendências para diretor, secretaria, financeiro, professor, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Mapear pendências para diretor, secretaria, financeiro, professor.
 - [ ] Criar ações contextuais.
 - [ ] Validar ordem de prioridade.
@@ -401,6 +419,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir escopo por permissões, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Definir escopo por permissões.
 - [ ] Pesquisar aluno, turma, fatura e ação.
 - [ ] Registrar atalhos e feedback.
@@ -416,6 +435,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Desenhar desktop, tablet e celular, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Desenhar desktop, tablet e celular.
 - [ ] Prever densidade de dados e formulário longo.
 - [ ] Testar leitor de tela e teclado.
@@ -431,6 +451,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Realizar 5 testes exploratórios com tarefas reais e dados fictícios, entregando resultado verificável para ux.
 
 **Checklist**
+
 - [ ] Realizar 5 testes exploratórios com tarefas reais e dados fictícios.
 - [ ] Registrar tempo, sus e erros.
 - [ ] Revisar prioridades.
@@ -438,7 +459,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Relatório antes/depois com top 10 ajustes e decisões rastreáveis.
 
 **Evidência obrigatória:** `evidencias/E02-08.md` · **Referência:** Design enterprise / WCAG
-
 
 ## E03 — Arquitetura SaaS e core modular (12 cards)
 
@@ -449,6 +469,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Decidir monólito modular primeiro, integrações por contratos, infraestrutura e adrs, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Decidir monólito modular primeiro, integrações por contratos, infraestrutura e adrs.
 - [ ] Justificar trade-offs.
 - [ ] Documentar nfrs.
@@ -464,6 +485,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Configurar pacotes frontend, backend, shared e tooling, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Configurar pacotes frontend, backend, shared e tooling.
 - [ ] Lint, typecheck e testes.
 - [ ] Templates de pr e conventional commits.
@@ -479,6 +501,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Separar identidade, cadastros, comercial, financeiro e acadêmico, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Separar identidade, cadastros, comercial, financeiro e acadêmico.
 - [ ] Impor regras de importação.
 - [ ] Registrar owners.
@@ -494,6 +517,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar tenant, rede, escola e unidade, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Modelar tenant, rede, escola e unidade.
 - [ ] Propagar contexto em cada requisição e job.
 - [ ] Testar cross-tenant.
@@ -509,6 +533,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Padronizar ids, timestamps, soft-delete onde aplicável, índices e migrações, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Padronizar ids, timestamps, soft-delete onde aplicável, índices e migrações.
 - [ ] Definir rollback e lock strategy.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -524,6 +549,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Projetar eventos de domínio, idempotência e transactional outbox, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Projetar eventos de domínio, idempotência e transactional outbox.
 - [ ] Tratar reentrega.
 - [ ] Prover auditoria.
@@ -539,6 +565,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Adicionar jobs duráveis, dlq, backoff e visão de reprocessamento, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Adicionar jobs duráveis, dlq, backoff e visão de reprocessamento.
 - [ ] Especificar timeout e quotas.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -554,6 +581,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar openapi, erros rfc-style, paginação, filtros e idempotency keys, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Criar openapi, erros rfc-style, paginação, filtros e idempotency keys.
 - [ ] Incluir exemplos e sdk base.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -569,6 +597,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Distinguir ambiente, tenant, unidade, usuário e módulos habilitados, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Distinguir ambiente, tenant, unidade, usuário e módulos habilitados.
 - [ ] Excluir segredo de logs.
 - [ ] Registrar histórico.
@@ -584,6 +613,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir uploads, limites, tipos, links temporários, varredura, ciclo de vida e retenção, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Definir uploads, limites, tipos, links temporários, varredura, ciclo de vida e retenção.
 - [ ] Tratar documentos de menores.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -599,6 +629,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Indexar entidades selecionadas e atualizações, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Indexar entidades selecionadas e atualizações.
 - [ ] Aplicar filtros de autorização na fonte.
 - [ ] Testar exclusões.
@@ -614,6 +645,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Separar idioma, moeda, fuso, numeração e calendário, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Separar idioma, moeda, fuso, numeração e calendário.
 - [ ] Priorizar pt-br.
 - [ ] Definir formato fiscal via adaptadores.
@@ -621,7 +653,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Datas/moedas consistentes em UI, API, exports e jobs, com testes de fusos.
 
 **Evidência obrigatória:** `evidencias/E03-12.md` · **Referência:** SAP clean core / APIs
-
 
 ## E04 — Identidade, segurança e LGPD (9 cards)
 
@@ -632,6 +663,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Realizar threat modeling para menor de idade, dados financeiros e multi-tenant, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Realizar threat modeling para menor de idade, dados financeiros e multi-tenant.
 - [ ] Criar mitigações e owners.
 - [ ] Revisar antes do mvp.
@@ -647,6 +679,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir sso/oidc, mfa para privilegiados, recuperação e rotação, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Definir sso/oidc, mfa para privilegiados, recuperação e rotação.
 - [ ] Expiração e revogação.
 - [ ] Limitar brute force.
@@ -662,6 +695,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear rbac+atributos por tenant e unidade, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Mapear rbac+atributos por tenant e unidade.
 - [ ] Evitar poder excessivo.
 - [ ] Formalizar sod financeira.
@@ -677,6 +711,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Aplicar política a apis, relatórios, busca, exportação, jobs e websocket, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Aplicar política a apis, relatórios, busca, exportação, jobs e websocket.
 - [ ] Testes por papel/tenant.
 - [ ] Negar padrão.
@@ -692,6 +727,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Registrar quem/quando/o quê/de-para em eventos críticos, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Registrar quem/quando/o quê/de-para em eventos críticos.
 - [ ] Mascarar pii.
 - [ ] Prever retenção e busca.
@@ -707,6 +743,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear finalidade, bases legais, controlador/operador, retenção e direitos, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Mapear finalidade, bases legais, controlador/operador, retenção e direitos.
 - [ ] Tratar dados de menores com revisão jurídica.
 - [ ] Dpia conforme risco.
@@ -722,6 +759,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Usar tls, criptografia em repouso conforme risco, secret manager, rotação e scanner, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Usar tls, criptografia em repouso conforme risco, secret manager, rotação e scanner.
 - [ ] Definir resposta a incidente.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -737,6 +775,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Configurar exportações auditáveis, exclusão/anonimização quando legalmente cabível e legal hold, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Configurar exportações auditáveis, exclusão/anonimização quando legalmente cabível e legal hold.
 - [ ] Evitar deleção financeira indevida.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -752,6 +791,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear requisitos asvs aplicáveis, entregando resultado verificável para plataforma.
 
 **Checklist**
+
 - [ ] Mapear requisitos asvs aplicáveis.
 - [ ] Incluir sast, sca, secret scan e dast controlado.
 - [ ] Registrar exceções aprovadas.
@@ -759,7 +799,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Checklist ASVS com evidências e nenhuma vulnerabilidade crítica em aberto no release.
 
 **Evidência obrigatória:** `evidencias/E04-09.md` · **Referência:** OWASP ASVS / ANPD
-
 
 ## E05 — Cadastros e jornada de matrícula (7 cards)
 
@@ -770,6 +809,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar identidade de pessoa independente de papel, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Criar identidade de pessoa independente de papel.
 - [ ] Suportar aluno, responsável, contato e pagador.
 - [ ] Padronizar vínculos.
@@ -785,6 +825,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir rede, campus, unidade e permissões, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Definir rede, campus, unidade e permissões.
 - [ ] Campos por segmento.
 - [ ] Importação inicial.
@@ -800,6 +841,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar períodos, curso, modalidade, carga horária e oferta, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Modelar períodos, curso, modalidade, carga horária e oferta.
 - [ ] Validar estados.
 - [ ] Criar dados de seed.
@@ -815,6 +857,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Formulário por etapa, documentos, contato e histórico, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Formulário por etapa, documentos, contato e histórico.
 - [ ] Validações brasileiras.
 - [ ] Evitar coleta excessiva.
@@ -830,6 +873,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear elegibilidade, reservas, matrícula ativa/trancada/cancelada, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Mapear elegibilidade, reservas, matrícula ativa/trancada/cancelada.
 - [ ] Versionar mudanças.
 - [ ] Disparar eventos.
@@ -845,6 +889,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar versões e aceites, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Modelar versões e aceites.
 - [ ] Anexar documentos.
 - [ ] Guardar evidências e retenção.
@@ -861,6 +906,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Normalizar, detectar homônimos e duplicidades, entregando resultado verificável para secretaria.
 
 **Checklist**
+
 - [ ] Normalizar, detectar homônimos e duplicidades.
 - [ ] Permitir merge auditado.
 - [ ] Documentar prevenção.
@@ -868,7 +914,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Merge preserva vínculos e possui trilha de reversão ou correção controlada.
 
 **Evidência obrigatória:** `evidencias/E05-07.md` · **Referência:** ERP educacional / qualidade de dados
-
 
 ## E06 — CRM e comercial educacional (8 cards)
 
@@ -879,6 +924,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Capturar contato, origem, campanha e preferências, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Capturar contato, origem, campanha e preferências.
 - [ ] Deduplicar.
 - [ ] Aplicar base legal.
@@ -895,6 +941,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Configurar estágios e motivos de perda, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Configurar estágios e motivos de perda.
 - [ ] Registrar histórico e métricas.
 - [ ] Oferecer acessibilidade no drag-drop.
@@ -910,6 +957,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Distribuir por unidade/equipe e round-robin, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Distribuir por unidade/equipe e round-robin.
 - [ ] Definir sla de contato.
 - [ ] Registrar atividades.
@@ -925,6 +973,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Gerir curso, duração, preço, descontos, vigência, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Gerir curso, duração, preço, descontos, vigência.
 - [ ] Exigir aprovação por alçada.
 - [ ] Simular total.
@@ -940,6 +989,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Reutilizar pessoa, curso, proposta e contrato, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Reutilizar pessoa, curso, proposta e contrato.
 - [ ] Evitar digitação repetida.
 - [ ] Emitir evento financeiro.
@@ -955,6 +1005,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir regras versionadas e elegibilidade, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Definir regras versionadas e elegibilidade.
 - [ ] Detectar cancelamento/chargeback.
 - [ ] Calcular com precisão.
@@ -970,6 +1021,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Instrumentar origem e etapa, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Instrumentar origem e etapa.
 - [ ] Documentar atribuição e taxa de conversão.
 - [ ] Segmentar por unidade.
@@ -985,6 +1037,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar lembretes e follow-up sob opt-in, entregando resultado verificável para crm.
 
 **Checklist**
+
 - [ ] Criar lembretes e follow-up sob opt-in.
 - [ ] Limites de envio, supervisão e opt-out.
 - [ ] Registrar resultados.
@@ -992,7 +1045,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Nenhum disparo sem política válida e toda automação pode ser desligada.
 
 **Evidência obrigatória:** `evidencias/E06-08.md` · **Referência:** Dynamics 365 / processos
-
 
 ## E07 — Financeiro e cobrança (10 cards)
 
@@ -1003,6 +1055,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar lançamentos, vencimentos, categorias e centros de custo, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Criar lançamentos, vencimentos, categorias e centros de custo.
 - [ ] Regras de competência.
 - [ ] Conciliar com matrícula.
@@ -1018,6 +1071,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Projetar partidas equilibradas quando adotadas, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Projetar partidas equilibradas quando adotadas.
 - [ ] Lançar correções por estorno, nunca alterar histórico.
 - [ ] Construir relatório de integridade.
@@ -1033,6 +1087,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar plano, parcelas, juros/multas configurados legalmente, descontos e feriados, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Modelar plano, parcelas, juros/multas configurados legalmente, descontos e feriados.
 - [ ] Prevenir duplicação.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1048,6 +1103,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Escolher psp, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Escolher psp.
 - [ ] Homologar cobrança, pagamento, expiração e webhook assinado.
 - [ ] Usar idempotência.
@@ -1063,6 +1119,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar registro, remessa/retorno quando aplicável e status, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Modelar registro, remessa/retorno quando aplicável e status.
 - [ ] Homologar fornecedor.
 - [ ] Tratar retorno tardio.
@@ -1078,6 +1135,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir transições e compensações, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Definir transições e compensações.
 - [ ] Separar autorização e execução.
 - [ ] Notificar sistemas dependentes.
@@ -1093,6 +1151,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Simular negociação, regras de desconto e cronograma, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Simular negociação, regras de desconto e cronograma.
 - [ ] Preservar dívida original e histórico.
 - [ ] Gerar novo instrumento.
@@ -1108,6 +1167,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Importar extratos autorizados, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Importar extratos autorizados.
 - [ ] Conciliar automático e manual.
 - [ ] Sinalizar divergências.
@@ -1124,6 +1184,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Calcular aging por data, unidade e turma, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Calcular aging por data, unidade e turma.
 - [ ] Excluir anulações.
 - [ ] Reconciliar com contas a receber.
@@ -1139,6 +1200,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Levantar município/regime/provedor com contabilidade, entregando resultado verificável para financeiro.
 
 **Checklist**
+
 - [ ] Levantar município/regime/provedor com contabilidade.
 - [ ] Desenhar adaptador nfs-e.
 - [ ] Classificar regras regionais e validação jurídica.
@@ -1146,7 +1208,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Especificação fiscal aprovada; emissão somente após homologação por município.
 
 **Evidência obrigatória:** `evidencias/E07-10.md` · **Referência:** Oracle / integridade financeira
-
 
 ## E08 — Acadêmico e pedagógico (8 cards)
 
@@ -1157,6 +1218,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir capacidade, unidade, requisitos de professor e oferta, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Definir capacidade, unidade, requisitos de professor e oferta.
 - [ ] Validar sobreposição.
 - [ ] Modelar estados.
@@ -1172,6 +1234,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar recorrências, feriados, remarcações e salas, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Modelar recorrências, feriados, remarcações e salas.
 - [ ] Detectar conflitos.
 - [ ] Notificar mudanças.
@@ -1187,6 +1250,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Suportar professor, justificativa e atraso, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Suportar professor, justificativa e atraso.
 - [ ] Registrar revisão e trilha.
 - [ ] Exportar dados por turma.
@@ -1202,6 +1266,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear pwa no dispositivo confiável, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Mapear pwa no dispositivo confiável.
 - [ ] Armazenar mínimo.
 - [ ] Resolver conflitos de edição.
@@ -1218,6 +1283,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Configurar critérios, períodos e recuperação, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Configurar critérios, períodos e recuperação.
 - [ ] Calcular médias com regras versionadas.
 - [ ] Bloquear publicação indevida.
@@ -1233,6 +1299,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Registrar conteúdo ministrado, materiais e tarefas, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Registrar conteúdo ministrado, materiais e tarefas.
 - [ ] Restringir por papel.
 - [ ] Vincular ao horário.
@@ -1248,6 +1315,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar templates e emissão com código verificador, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Criar templates e emissão com código verificador.
 - [ ] Regras de conclusão.
 - [ ] Revogação auditável.
@@ -1263,6 +1331,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear migração de turma e unidade, aproveitamento e histórico, entregando resultado verificável para acadêmico.
 
 **Checklist**
+
 - [ ] Mapear migração de turma e unidade, aproveitamento e histórico.
 - [ ] Refletir efeitos financeiros.
 - [ ] Registrar aprovações.
@@ -1270,7 +1339,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Transições mantêm integridade de frequência, notas e cobranças.
 
 **Evidência obrigatória:** `evidencias/E08-08.md` · **Referência:** ERP educacional / UX
-
 
 ## E09 — Comunicação omnichannel (6 cards)
 
@@ -1281,6 +1349,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Catalogar eventos de matrícula, aula e cobrança, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Catalogar eventos de matrícula, aula e cobrança.
 - [ ] Diferenciar transacional e marketing.
 - [ ] Consentimentos e frequência.
@@ -1296,6 +1365,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar editor restrito, preview e revisão, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Criar editor restrito, preview e revisão.
 - [ ] Validar placeholders e idioma.
 - [ ] Incluir proteção a pii.
@@ -1311,6 +1381,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar adapters e webhooks, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Modelar adapters e webhooks.
 - [ ] Homologar whatsapp business api, e-mail e sms conforme contrato.
 - [ ] Respeitar políticas.
@@ -1326,6 +1397,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Armazenar threads e eventos autorizados, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Armazenar threads e eventos autorizados.
 - [ ] Roteamento por unidade.
 - [ ] Mascaramento e tempo de resposta.
@@ -1341,6 +1413,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Construir segmentação, janelas de envio, opt-out e aprovação, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Construir segmentação, janelas de envio, opt-out e aprovação.
 - [ ] Pré-visualizar público.
 - [ ] Limite por tenant.
@@ -1356,6 +1429,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Permitir configuração por responsável/aluno e evento, entregando resultado verificável para comunicação.
 
 **Checklist**
+
 - [ ] Permitir configuração por responsável/aluno e evento.
 - [ ] Notificação in-app.
 - [ ] Preferências por canal.
@@ -1363,7 +1437,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Preferências são respeitadas, com exceções transacionais documentadas.
 
 **Evidência obrigatória:** `evidencias/E09-06.md` · **Referência:** APIs oficiais / governança
-
 
 ## E10 — Portais, app e AVA (6 cards)
 
@@ -1374,6 +1447,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Exibir aulas, frequência, notas, comunicados e documentos autorizados, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Exibir aulas, frequência, notas, comunicados e documentos autorizados.
 - [ ] Projetar mobile-first.
 - [ ] A11y.
@@ -1389,6 +1463,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Permitir vínculos verificados, notificações, documentos e faturas, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Permitir vínculos verificados, notificações, documentos e faturas.
 - [ ] Separar responsável legal e financeiro.
 - [ ] Trilha.
@@ -1404,6 +1479,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Integrar links seguros de cobrança, comprovante e renegociação permitida, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Integrar links seguros de cobrança, comprovante e renegociação permitida.
 - [ ] Sem manipular cartão bruto.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1419,6 +1495,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar manifest, caching seletivo, atualização segura e fallbacks, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Criar manifest, caching seletivo, atualização segura e fallbacks.
 - [ ] Não persistir dados sensíveis sem justificativa.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1434,6 +1511,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar trilhas, anexos, progresso e permissões, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Modelar trilhas, anexos, progresso e permissões.
 - [ ] Avaliar construir x integrar lms.
 - [ ] Importar conteúdo licenciado.
@@ -1449,6 +1527,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Priorizar chamada, avaliações, diário e comunicados, entregando resultado verificável para experiência.
 
 **Checklist**
+
 - [ ] Priorizar chamada, avaliações, diário e comunicados.
 - [ ] Simplificar fluxo para tablets.
 - [ ] Validar com professor.
@@ -1456,7 +1535,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Professor conclui chamada e lançamento sem acesso a turmas de terceiros.
 
 **Evidência obrigatória:** `evidencias/E10-06.md` · **Referência:** Acessibilidade / self-service
-
 
 ## E11 — Dados, BI, automações e IA (7 cards)
 
@@ -1467,6 +1545,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir fórmulas, granularidade, timezone e owner, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Definir fórmulas, granularidade, timezone e owner.
 - [ ] Garantir coerência financeiro/crm/acadêmico.
 - [ ] Versionar.
@@ -1482,6 +1561,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar visões com contexto de tenant/unidade, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Modelar visões com contexto de tenant/unidade.
 - [ ] Classificação pii.
 - [ ] Atualizações incrementais.
@@ -1498,6 +1578,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Dar contexto, tendência e próxima ação, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Dar contexto, tendência e próxima ação.
 - [ ] Exportações seguras.
 - [ ] Tratamento de dados ausentes.
@@ -1513,6 +1594,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar regras explicáveis para atraso, evasão e matrícula parada, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Criar regras explicáveis para atraso, evasão e matrícula parada.
 - [ ] Evitar discriminação.
 - [ ] Permitir ajuste.
@@ -1528,6 +1610,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir gatilhos/eventos, condições e ações permitidas, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Definir gatilhos/eventos, condições e ações permitidas.
 - [ ] Dry-run e versionamento.
 - [ ] Evitar loops.
@@ -1543,6 +1626,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Restringir contexto por tenant/role, citar origem, filtrar pii, logs mínimos, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Restringir contexto por tenant/role, citar origem, filtrar pii, logs mínimos.
 - [ ] Testar prompt injection.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1558,6 +1642,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Sugerir próximas tarefas, risco de inadimplência e reposição, entregando resultado verificável para inteligência.
 
 **Checklist**
+
 - [ ] Sugerir próximas tarefas, risco de inadimplência e reposição.
 - [ ] Definir fairness e feedback.
 - [ ] Comparar baseline.
@@ -1565,7 +1650,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Recomendação explica base e pode ser recusada; sem decisões automáticas irreversíveis.
 
 **Evidência obrigatória:** `evidencias/E11-07.md` · **Referência:** BI governado / IA assistida
-
 
 ## E12 — Integrações e migração (9 cards)
 
@@ -1576,6 +1660,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Entrevistar cliente e fornecedores, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Entrevistar cliente e fornecedores.
 - [ ] Catalogar crm, psp, assinatura, contabilidade e lms.
 - [ ] Definir contratos.
@@ -1591,6 +1676,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Upload autorizado, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Upload autorizado.
 - [ ] Mapeamento de colunas.
 - [ ] Validação e dry-run.
@@ -1607,6 +1693,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Mapear entidades, ids externos, deduplicação e histórico, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Mapear entidades, ids externos, deduplicação e histórico.
 - [ ] Negociar exportação autorizada.
 - [ ] Criar rollback.
@@ -1622,6 +1709,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Rodar carga fictícia/anonimizada, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Rodar carga fictícia/anonimizada.
 - [ ] Comparar contagens, valores e relacionamentos.
 - [ ] Simular erros e reexecução.
@@ -1637,6 +1725,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Validar assinatura, timestamp, retries, dlq e ids, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Validar assinatura, timestamp, retries, dlq e ids.
 - [ ] Catalogar rate limits.
 - [ ] Monitorar integração.
@@ -1652,6 +1741,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Publicar scopes, exemplos, sandbox, api keys rotacionáveis e limites, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Publicar scopes, exemplos, sandbox, api keys rotacionáveis e limites.
 - [ ] Versionar e depreciar.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1667,6 +1757,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Exportar dados e anexos em formatos abertos, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Exportar dados e anexos em formatos abertos.
 - [ ] Documentar esquema.
 - [ ] Verificar autorização e lgpd.
@@ -1682,6 +1773,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Validar psp, assinatura, mensageria e fiscal, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Validar psp, assinatura, mensageria e fiscal.
 - [ ] Credenciais segregadas, sandbox e custos.
 - [ ] Registrar falhas.
@@ -1697,6 +1789,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Criar monitor de sync, dead letters, versão e alertas, entregando resultado verificável para integrações.
 
 **Checklist**
+
 - [ ] Criar monitor de sync, dead letters, versão e alertas.
 - [ ] Permitir reprocessamento com aprovação.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1704,7 +1797,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Falhas visíveis e recuperáveis com rastreio end-to-end por transação.
 
 **Evidência obrigatória:** `evidencias/E12-09.md` · **Referência:** APIs enterprise / reversibilidade
-
 
 ## E13 — Catálogo comercial e módulos SaaS (7 cards)
 
@@ -1715,6 +1807,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Separar core gratuito/incluso, secretaria, crm, financeiro, acadêmico, portais, mensageria, bi e ia, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Separar core gratuito/incluso, secretaria, crm, financeiro, acadêmico, portais, mensageria, bi e ia.
 - [ ] Modelar dependências.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1730,6 +1823,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Validar licença no servidor, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Validar licença no servidor.
 - [ ] Controlar features, seats e limites.
 - [ ] Registrar mudanças.
@@ -1746,6 +1840,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Modelar mensal/anual, piloto e franquia, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Modelar mensal/anual, piloto e franquia.
 - [ ] Atribuir limites claros.
 - [ ] Versionar tabela comercial.
@@ -1761,6 +1856,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Provisionar workspace isolado, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Provisionar workspace isolado.
 - [ ] Upgrade sem migração destrutiva.
 - [ ] Downgrade preserva dados e oferece exportação.
@@ -1776,6 +1872,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Medir mensagens, storage, usuários e automações sem expor pii, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Medir mensagens, storage, usuários e automações sem expor pii.
 - [ ] Alertas de consumo.
 - [ ] Reconciliação.
@@ -1791,6 +1888,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Integrar provedor de cobrança, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Integrar provedor de cobrança.
 - [ ] Notas conforme operação própria.
 - [ ] Dunning proporcional.
@@ -1807,6 +1905,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Suporte com acesso temporário aprovado, trilha, impersonation controlada e dados mascarados, entregando resultado verificável para comercialização.
 
 **Checklist**
+
 - [ ] Suporte com acesso temporário aprovado, trilha, impersonation controlada e dados mascarados.
 - [ ] Onboarding autoatendido.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1814,7 +1913,6 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Suporte não acessa dados de cliente sem autorização e ação auditada.
 
 **Evidência obrigatória:** `evidencias/E13-07.md` · **Referência:** SaaS enterprise / entitlements
-
 
 ## E14 — Qualidade, SRE e lançamento (10 cards)
 
@@ -1825,6 +1923,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Padronizar unit, integração, contrato, e2e e evidências, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Padronizar unit, integração, contrato, e2e e evidências.
 - [ ] Template issue/pr.
 - [ ] Red-green-refactor para regras.
@@ -1840,6 +1939,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Pipeline paralelo de lint, tipos, testes, scan e build, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Pipeline paralelo de lint, tipos, testes, scan e build.
 - [ ] Branch protection.
 - [ ] Ambiente de preview sem dados reais.
@@ -1855,6 +1955,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Automatizar lead→matrícula→cobrança→turma→presença, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Automatizar lead→matrícula→cobrança→turma→presença.
 - [ ] Acessibilidade e permissão.
 - [ ] Seed determinística.
@@ -1870,6 +1971,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Gerar cenários de parcelamento, estorno, conciliação e retry, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Gerar cenários de parcelamento, estorno, conciliação e retry.
 - [ ] Checar invariantes.
 - [ ] Usar valores monetários seguros.
@@ -1885,6 +1987,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Medir latência p50/p95, throughput e erros com dataset realista fictício, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Medir latência p50/p95, throughput e erros com dataset realista fictício.
 - [ ] Estabelecer budget por endpoint.
 - [ ] Analisar gargalo.
@@ -1900,6 +2003,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Infra as code, migrations expand/contract, preview e canary, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Infra as code, migrations expand/contract, preview e canary.
 - [ ] Flags de kill switch.
 - [ ] Rollback testado.
@@ -1915,6 +2019,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Adicionar logs estruturados, traces, métricas, dashboards e alertas, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Adicionar logs estruturados, traces, métricas, dashboards e alertas.
 - [ ] Correlação por tenant sem pii.
 - [ ] Runbook.
@@ -1930,6 +2035,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Definir rto/rpo por contrato, backups cifrados e teste de restore, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Definir rto/rpo por contrato, backups cifrados e teste de restore.
 - [ ] Incident response.
 - [ ] Plano de continuidade.
@@ -1945,6 +2051,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Validar 10 jornadas reais anonimizadas, treinamento e observação, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Validar 10 jornadas reais anonimizadas, treinamento e observação.
 - [ ] Coletar defeitos e tempo de tarefa.
 - [ ] Gate go/no-go.
@@ -1960,6 +2067,7 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Objetivo:** Publicar docs, changelog, suporte, roadmap, métricas de adoção e processo de triagem, entregando resultado verificável para qualidade.
 
 **Checklist**
+
 - [ ] Publicar docs, changelog, suporte, roadmap, métricas de adoção e processo de triagem.
 - [ ] Revisar pós-piloto.
 - [ ] Documentar cenários-limite, riscos e testes de regressão.
@@ -1967,4 +2075,3 @@ Construir um **ERP educacional SaaS**, familiar nos fluxos da escola, original n
 **Critério de aceite:** Primeiro release tem playbook, rollback, incidentes e priorização de feedback.
 
 **Evidência obrigatória:** `evidencias/E14-10.md` · **Referência:** Microsoft Well-Architected
-

@@ -4,7 +4,7 @@
 
 Aplicação inicial: `packages/domain/src/{identity,tenancy,authorization,finance,enrollment,entitlements}/**/*.{ts,tsx}` após estruturação. Config de referência em `templates/vitest.config.example.ts`, a adaptar ao layout e versão verificados.
 
-Diferenciar *não instrumentado* de *100%*: o conjunto de arquivos deve aparecer no relatório mesmo se não importado pelos testes. Falha de instrumentação deve ser tratada como FAIL.
+Diferenciar _não instrumentado_ de _100%_: o conjunto de arquivos deve aparecer no relatório mesmo se não importado pelos testes. Falha de instrumentação deve ser tratada como FAIL.
 
 ### Anti-gaming
 

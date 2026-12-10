@@ -1,0 +1,36 @@
+name: Requisição de design
+description: Trabalho de design/UI (tokens, componentes, telas).
+labels: ["type:design"]
+body:
+  - type: textarea
+    id: necessidade
+    attributes:
+      label: Necessidade
+    validations:
+      required: true
+  - type: input
+    id: figma
+    attributes:
+      label: Figma node ID
+      description: ID do node no Figma (se aplicável).
+    validations:
+      required: false
+  - type: textarea
+    id: componentes
+    attributes:
+      label: Tokens/componentes afetados
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+    validations:
+      required: true
+  - type: input
+    id: refs
+    attributes:
+      label: Referências
+      description: Card ID / Spec ID / ADR (se houver).
+    validations:
+      required: false

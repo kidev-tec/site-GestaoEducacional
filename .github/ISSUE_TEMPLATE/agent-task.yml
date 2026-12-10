@@ -1,0 +1,49 @@
+name: Tarefa para agente
+description: Trabalho executável por agente de IA com autonomia e critérios explícitos.
+labels: ["agent:eligible"]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+    validations:
+      required: true
+  - type: input
+    id: card_id
+    attributes:
+      label: Card ID
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Escopo
+      description: Inclua explicitamente o que está fora do escopo.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidência exigida
+      description: O que constitui prova de conclusão (comandos, stdout, SHAs).
+    validations:
+      required: true
+  - type: textarea
+    id: permissoes
+    attributes:
+      label: Permissões
+      description: Nível de autonomia; quando exigir revisão humana.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências
+    validations:
+      required: false

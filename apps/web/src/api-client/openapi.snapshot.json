@@ -81,10 +81,7 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "studentId",
-                  "offerId"
-                ],
+                "required": ["studentId", "offerId"],
                 "properties": {
                   "studentId": {
                     "type": "string"
@@ -113,9 +110,7 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "to"
-                ],
+                "required": ["to"],
                 "properties": {
                   "to": {
                     "type": "string",
@@ -180,18 +175,11 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "type",
-                  "amountCents"
-                ],
+                "required": ["type", "amountCents"],
                 "properties": {
                   "type": {
                     "type": "string",
-                    "enum": [
-                      "CHARGE",
-                      "PAYMENT",
-                      "REVERSAL"
-                    ]
+                    "enum": ["CHARGE", "PAYMENT", "REVERSAL"]
                   },
                   "amountCents": {
                     "type": "integer"
@@ -237,9 +225,7 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "name"
-                ],
+                "required": ["name"],
                 "properties": {
                   "name": {
                     "type": "string"
@@ -274,19 +260,11 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "kind",
-                  "name",
-                  "unitId"
-                ],
+                "required": ["kind", "name", "unitId"],
                 "properties": {
                   "kind": {
                     "type": "string",
-                    "enum": [
-                      "STUDENT",
-                      "GUARDIAN",
-                      "STAFF"
-                    ]
+                    "enum": ["STUDENT", "GUARDIAN", "STAFF"]
                   },
                   "name": {
                     "type": "string"
@@ -399,10 +377,7 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": [
-                  "guardianId",
-                  "relation"
-                ],
+                "required": ["guardianId", "relation"],
                 "properties": {
                   "guardianId": {
                     "type": "string"

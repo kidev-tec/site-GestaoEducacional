@@ -1,0 +1,47 @@
+name: Proposta de arquitetura
+description: Mudança arquitetural ou ADR.
+labels: ["type:architecture"]
+body:
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Impacto
+    validations:
+      required: true
+  - type: input
+    id: adr
+    attributes:
+      label: ADR
+      description: Link do ADR, se já existir.
+    validations:
+      required: false
+  - type: textarea
+    id: migracao_rollback
+    attributes:
+      label: Migração e rollback
+    validations:
+      required: true
+  - type: textarea
+    id: riscos
+    attributes:
+      label: Riscos
+    validations:
+      required: true

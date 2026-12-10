@@ -1,41 +1,45 @@
-import { useState } from 'react';
-import { postV1LedgerEntries } from '../api-client/client';
-import { ApiError } from '../api-client/client';
-import { useLedgerBalance } from '../hooks/useData';
-import { formatBRL, humanError, parseReaisToCents } from '../lib/domain';
+import { useState } from 'react'
+import { ApiError, postV1LedgerEntries } from '../api-client/client'
+import { useLedgerBalance } from '../hooks/useData'
+import { formatBRL, humanError, parseReaisToCents } from '../lib/domain'
 
 export function LedgerView() {
-  const { state, reload } = useLedgerBalance();
-  const [type, setType] = useState<'CHARGE' | 'PAYMENT'>('CHARGE');
-  const [amount, setAmount] = useState('');
-  const [feedback, setFeedback] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
-  const [busy, setBusy] = useState(false);
+  const { state, reload } = useLedgerBalance()
+  const [type, setType] = useState<'CHARGE' | 'PAYMENT'>('CHARGE')
+  const [amount, setAmount] = useState('')
+  const [feedback, setFeedback] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null)
+  const [busy, setBusy] = useState(false)
 
   async function handlePost(e: React.FormEvent) {
-    e.preventDefault();
+    e.preventDefault()
     // parser estrito: recusa >2 casas, sinal, notação científica — nunca arredonda (RF-014)
-    const cents = parseReaisToCents(amount);
+    const cents = parseReaisToCents(amount)
     if (cents === null) {
-      setFeedback({ kind: 'error', text: 'Valor inválido. Use até 2 casas decimais (ex.: 150,00). Valores devem ser positivos.' });
-      return;
+      setFeedback({
+        kind: 'error',
+        text: 'Valor inválido. Use até 2 casas decimais (ex.: 150,00). Valores devem ser positivos.',
+      })
+      return
     }
-    setBusy(true);
-    setFeedback(null);
+    setBusy(true)
+    setFeedback(null)
     try {
       const created = (await postV1LedgerEntries(
         { type, amountCents: type === 'PAYMENT' ? -cents : cents },
         crypto.randomUUID(),
-      )) as { id: string; replay: boolean };
+      )) as { id: string; replay: boolean }
       setFeedback({
         kind: 'ok',
-        text: created.replay ? 'Reenvio detectado — nenhum lançamento duplicado.' : `Lançamento ${created.id} registrado.`,
-      });
-      reload();
+        text: created.replay
+          ? 'Reenvio detectado — nenhum lançamento duplicado.'
+          : `Lançamento ${created.id} registrado.`,
+      })
+      reload()
     } catch (err) {
-      const status = err instanceof ApiError ? err.status : 500;
-      setFeedback({ kind: 'error', text: humanError(status, '') });
+      const status = err instanceof ApiError ? err.status : 500
+      setFeedback({ kind: 'error', text: humanError(status, '') })
     } finally {
-      setBusy(false);
+      setBusy(false)
     }
   }
 
@@ -47,7 +51,9 @@ export function LedgerView() {
       {state.status === 'error' && (
         <p role="alert" style={{ color: 'var(--danger)' }}>
           {state.message}{' '}
-          <button onClick={reload}>Tentar novamente</button>
+          <button type="button" onClick={reload}>
+            Tentar novamente
+          </button>
         </p>
       )}
       {state.status === 'ok' && (
@@ -56,9 +62,21 @@ export function LedgerView() {
         </p>
       )}
 
-      <form onSubmit={handlePost} style={{ display: 'flex', gap: 'var(--space-2)', flexWrap: 'wrap', marginTop: 'var(--space-4)' }}>
+      <form
+        onSubmit={handlePost}
+        style={{
+          display: 'flex',
+          gap: 'var(--space-2)',
+          flexWrap: 'wrap',
+          marginTop: 'var(--space-4)',
+        }}
+      >
         <label htmlFor="ltype">Tipo</label>
-        <select id="ltype" value={type} onChange={(e) => setType(e.target.value as 'CHARGE' | 'PAYMENT')}>
+        <select
+          id="ltype"
+          value={type}
+          onChange={(e) => setType(e.target.value as 'CHARGE' | 'PAYMENT')}
+        >
           <option value="CHARGE">Cobrança</option>
           <option value="PAYMENT">Pagamento</option>
         </select>
@@ -76,10 +94,13 @@ export function LedgerView() {
         </button>
       </form>
       {feedback && (
-        <p role="status" style={{ color: feedback.kind === 'ok' ? 'var(--success)' : 'var(--danger)' }}>
+        <p
+          role="status"
+          style={{ color: feedback.kind === 'ok' ? 'var(--success)' : 'var(--danger)' }}
+        >
           {feedback.text}
         </p>
       )}
     </section>
-  );
+  )
 }

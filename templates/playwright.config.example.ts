@@ -1,5 +1,5 @@
 // EXEMPLO — configurar baseURL/webServer quando aplicação existir.
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig, devices } from '@playwright/test'
 
 export default defineConfig({
   testDir: './apps/web/e2e',
@@ -18,4 +18,4 @@ export default defineConfig({
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },
   ],
   // webServer será ativado depois que apps/web for criado.
-});
+})

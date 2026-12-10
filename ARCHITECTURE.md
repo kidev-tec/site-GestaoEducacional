@@ -88,15 +88,15 @@ Education.EnrollStudent(command, actorContext, tenantContext)
 
 ## 5. Invariantes de dados e de segurança
 
-| Invariante | Obrigação de projeto | Evidência mínima |
-|---|---|---|
-| Isolamento multi-tenant | Contexto de tenant deriva da autenticação/autorização, validado em consultas e mutações | Testes adversariais cross-tenant em API, jobs e relatórios |
-| Autorização | Checagem server-side por ator/ação/recurso/contexto | Matriz RBAC/ABAC e testes negativos |
-| Financeiro | Transações consistentes, idempotência em efeitos externos, trilha de compensação/estorno | Testes de retry, concorrência, falhas parciais e reconciliação |
-| Auditoria | Quem, o quê, quando, tenant e correlação sem vazamento desnecessário de PII | Testes de imutabilidade e controle de acesso |
-| Dados pessoais | Minimização, retenção, finalidade, direitos e controles LGPD | Mapa de dados + revisão de segurança e privacidade |
-| Migrações | Expand → migrate → contract, testes de compatibilidade e ensaio de restauração | Plano testado e evidência de rollback/roll-forward |
-| Eventos | Delivery at-least-once não pode duplicar efeitos de negócio | Testes de replay e deduplicação |
+| Invariante              | Obrigação de projeto                                                                     | Evidência mínima                                               |
+| ----------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| Isolamento multi-tenant | Contexto de tenant deriva da autenticação/autorização, validado em consultas e mutações  | Testes adversariais cross-tenant em API, jobs e relatórios     |
+| Autorização             | Checagem server-side por ator/ação/recurso/contexto                                      | Matriz RBAC/ABAC e testes negativos                            |
+| Financeiro              | Transações consistentes, idempotência em efeitos externos, trilha de compensação/estorno | Testes de retry, concorrência, falhas parciais e reconciliação |
+| Auditoria               | Quem, o quê, quando, tenant e correlação sem vazamento desnecessário de PII              | Testes de imutabilidade e controle de acesso                   |
+| Dados pessoais          | Minimização, retenção, finalidade, direitos e controles LGPD                             | Mapa de dados + revisão de segurança e privacidade             |
+| Migrações               | Expand → migrate → contract, testes de compatibilidade e ensaio de restauração           | Plano testado e evidência de rollback/roll-forward             |
+| Eventos                 | Delivery at-least-once não pode duplicar efeitos de negócio                              | Testes de replay e deduplicação                                |
 
 **Autorização e cobrança reais, migrações destrutivas ou produção:** exigem aprovação humana. Referências: [ameaças](docs/SECURITY/THREAT_MODEL.md), [controles financeiros](docs/SECURITY/FINANCE_CONTROLS.md), [dados/LGPD](docs/SECURITY/LGPD_DATA_MAP.md) e [autonomia](docs/GOVERNANCE/AUTONOMY_POLICY.md).
 

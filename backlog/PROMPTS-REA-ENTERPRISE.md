@@ -82,6 +82,7 @@ Resultado: PASS / BLOCK / NOT TESTED por controle, evidência precisa, severidad
 
 ```md
 # [CARD_ID] — [TÍTULO]
+
 - Alvo/versão:
 - Data e ambiente:
 - Autorização e papel:

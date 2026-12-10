@@ -1,0 +1,4 @@
+# CODEOWNERS
+# Enforcement (exigir revisão de code owners) só é ativado com branch protection —
+# pendência BG-02, aplicação exclusivamente humana (Rafael).
+* @kidev-tec @rafaumeu

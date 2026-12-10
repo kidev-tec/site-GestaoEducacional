@@ -25,14 +25,14 @@ Este documento é a **especificação transversal de UX e UI**. O [Brand Book](d
 
 ## 3. Públicos e tarefas prioritárias
 
-| Persona | O que precisa fazer | Primeiro fluxo a desenhar |
-|---|---|---|
-| Secretaria | Localizar pessoa, cadastrar, matricular, emitir documentos | Buscar aluno → matrícula → confirmação |
-| Comercial | Captar e converter leads com histórico claro | Lead → qualificação → proposta → matrícula |
-| Financeiro | Ver títulos, recebimentos, inadimplência e reconciliação | Contrato → título → recebimento → baixa |
-| Docente | Visualizar turmas, chamada e avaliações | Turma → frequência → registro |
-| Direção | Priorizar exceções, acompanhar metas, identificar gargalos | Painel → indicador verificável → ação |
-| Administrador | Gerir unidades, usuários, módulos e permissões | Equipe → permissões → auditoria |
+| Persona       | O que precisa fazer                                        | Primeiro fluxo a desenhar                  |
+| ------------- | ---------------------------------------------------------- | ------------------------------------------ |
+| Secretaria    | Localizar pessoa, cadastrar, matricular, emitir documentos | Buscar aluno → matrícula → confirmação     |
+| Comercial     | Captar e converter leads com histórico claro               | Lead → qualificação → proposta → matrícula |
+| Financeiro    | Ver títulos, recebimentos, inadimplência e reconciliação   | Contrato → título → recebimento → baixa    |
+| Docente       | Visualizar turmas, chamada e avaliações                    | Turma → frequência → registro              |
+| Direção       | Priorizar exceções, acompanhar metas, identificar gargalos | Painel → indicador verificável → ação      |
+| Administrador | Gerir unidades, usuários, módulos e permissões             | Equipe → permissões → auditoria            |
 
 **Regra:** um mesmo dado pode aparecer em várias jornadas, mas deve ter origem, freshness e política de acesso coerentes. Identificar usuários reais e validar sua linguagem antes de declarar qualquer wireframe final.
 
@@ -74,13 +74,13 @@ Busca global com autorização contextual e resultados rotulados por tipo; atalh
 
 Os valores a seguir são **referências do kit, ainda não homologadas por contraste em todos os estados**.
 
-| Papel semântico | Referência atual | Uso |
-|---|---|---|
-| Marca/confiança | Navy `#14243A` | Identidade e estrutura |
-| Ação | Teal `#0F8E98` | Identidade; controles usam tokens `interactive` apropriados |
-| Inteligência | Violet `#6254C7` | Insights, foco e sinalização moderada |
-| Progresso | Green `#2A986E` | Progresso real, nunca apenas cor |
-| Marcos | Gold `#C19B55` | Destaques raros, não indicadores universais |
+| Papel semântico | Referência atual | Uso                                                         |
+| --------------- | ---------------- | ----------------------------------------------------------- |
+| Marca/confiança | Navy `#14243A`   | Identidade e estrutura                                      |
+| Ação            | Teal `#0F8E98`   | Identidade; controles usam tokens `interactive` apropriados |
+| Inteligência    | Violet `#6254C7` | Insights, foco e sinalização moderada                       |
+| Progresso       | Green `#2A986E`  | Progresso real, nunca apenas cor                            |
+| Marcos          | Gold `#C19B55`   | Destaques raros, não indicadores universais                 |
 
 - Usar tokens **semânticos** de tema claro/escuro para texto, superfícies, bordas, ação, foco, feedback e disabled.
 - Escala de espaçamento inicial de 4 px; radii e tipografia definidos em `DESIGN_TOKENS.json`.
@@ -98,17 +98,17 @@ Cada componente precisa de contrato de props/semântica, variações, story de e
 
 ## 7. Estados obrigatórios e feedback
 
-| Estado | Experiência obrigatória |
-|---|---|
-| Loading | Indicar progresso sem bloquear ações independentes; skeleton adequado |
-| Empty | Explicar motivo + próxima ação quando autorizada |
-| Error | Mensagem compreensível, contexto de falha, retry seguro quando aplicável |
-| Validation | Mensagem junto ao campo + resumo com foco acessível |
-| Forbidden | Explicar falta de permissão sem revelar dados protegidos |
-| Offline/stale | Informar freshness e limitar ações de risco |
-| Partial success | Informar exatamente o que funcionou e o que não funcionou |
-| Conflict/duplicate | Oferecer resolução segura, sem duplicar efeito financeiro |
-| Success | Somente depois de confirmação efetiva; apresentar identificador e próximos passos |
+| Estado             | Experiência obrigatória                                                           |
+| ------------------ | --------------------------------------------------------------------------------- |
+| Loading            | Indicar progresso sem bloquear ações independentes; skeleton adequado             |
+| Empty              | Explicar motivo + próxima ação quando autorizada                                  |
+| Error              | Mensagem compreensível, contexto de falha, retry seguro quando aplicável          |
+| Validation         | Mensagem junto ao campo + resumo com foco acessível                               |
+| Forbidden          | Explicar falta de permissão sem revelar dados protegidos                          |
+| Offline/stale      | Informar freshness e limitar ações de risco                                       |
+| Partial success    | Informar exatamente o que funcionou e o que não funcionou                         |
+| Conflict/duplicate | Oferecer resolução segura, sem duplicar efeito financeiro                         |
+| Success            | Somente depois de confirmação efetiva; apresentar identificador e próximos passos |
 
 Para operações irreversíveis: mostrar impacto, recurso, unidade/tenant, consequências e mecanismo de aprovação. Automações exigem versão, auditoria, rastro de execução, simulação e cancelamento quando possível.
 

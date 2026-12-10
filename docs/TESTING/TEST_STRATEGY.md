@@ -1,16 +1,16 @@
 # Test strategy — pirâmide + sistemas reais
 
-| Camada | Escopo | Ferramentas sugeridas | Gate |
-|---|---|---|---|
-| Unidade/TDD | invariantes, regras, RBAC/ABAC, ledger, matrícula | Vitest, fast-check | 100/100/100/100 domínio crítico |
-| Integração | Postgres, constraints, transação, workers, outbox | Vitest + Testcontainers, containers efêmeros | zero erros, isolamento por teste |
-| Contratos API | schema, status, auth e compatibilidade | OpenAPI + Orval + schema diff e validação | sem breaking change imprevista |
-| Componentes | estados, teclado, resposta, formulários | Storybook + Vitest addon, Testing Library | histórias e play tests por estado crítico |
-| Visual | regressão por tema, role e viewport | Playwright snapshots ou Chromatic | alteração explicada e aprovada |
-| E2E | entrada → ato de negócio → persistência → eventos | Playwright + API real + Postgres sintético | 100% journeys P0 passam |
-| Segurança | cross-tenant, IDOR, injection, replay, authz | testes programáticos + auditoria humana | nenhum HIGH/CRITICAL aberto |
-| Resiliência | retries, fila, falha API terceira, concorrência | fixtures, fault injection | recuperação e idempotência demonstradas |
-| Performance | latência e capacidade com observabilidade | k6 ou similar depois do baseline | SLO aprovado/medido |
+| Camada        | Escopo                                            | Ferramentas sugeridas                        | Gate                                      |
+| ------------- | ------------------------------------------------- | -------------------------------------------- | ----------------------------------------- |
+| Unidade/TDD   | invariantes, regras, RBAC/ABAC, ledger, matrícula | Vitest, fast-check                           | 100/100/100/100 domínio crítico           |
+| Integração    | Postgres, constraints, transação, workers, outbox | Vitest + Testcontainers, containers efêmeros | zero erros, isolamento por teste          |
+| Contratos API | schema, status, auth e compatibilidade            | OpenAPI + Orval + schema diff e validação    | sem breaking change imprevista            |
+| Componentes   | estados, teclado, resposta, formulários           | Storybook + Vitest addon, Testing Library    | histórias e play tests por estado crítico |
+| Visual        | regressão por tema, role e viewport               | Playwright snapshots ou Chromatic            | alteração explicada e aprovada            |
+| E2E           | entrada → ato de negócio → persistência → eventos | Playwright + API real + Postgres sintético   | 100% journeys P0 passam                   |
+| Segurança     | cross-tenant, IDOR, injection, replay, authz      | testes programáticos + auditoria humana      | nenhum HIGH/CRITICAL aberto               |
+| Resiliência   | retries, fila, falha API terceira, concorrência   | fixtures, fault injection                    | recuperação e idempotência demonstradas   |
+| Performance   | latência e capacidade com observabilidade         | k6 ou similar depois do baseline             | SLO aprovado/medido                       |
 
 ## Antes de implementar
 
