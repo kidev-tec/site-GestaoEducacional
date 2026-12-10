@@ -16,7 +16,7 @@
 ## 2. Reconciliação F0 executada nesta branch
 
 1. **context/ criado** (manifest.json + foundation-readiness.md): heads pós-reassinatura, modelo de 3 estados (baseline candidata vs aprovação humana vs integração) — espelha o padrão do repo api.
-2. **AGENTS.md `python` → `python3` (D-G12 MEDIUM)**: PENDENTE CONSENTIMENTO HUMANO — arquivo de instrução de agente; escrita automatizada exige aprovação explícita do usuário. Edição preparada: linha 50, `` `python scripts/validate_kit.py` `` → `` `python3 scripts/validate_kit.py` ``.
+2. **AGENTS.md `python` → `python3` (D-G12 MEDIUM)**: APLICADO nesta rodada F0 (card t_72f1f976 item 1 — instrução humana explícita): linha 50, `` `python scripts/validate_kit.py` `` → `` `python3 scripts/validate_kit.py` ``.
 3. Este repo NÃO possui gates.yml legado (apenas ci-pr/ci-nightly/ci-release) — item 2 do F0 não se aplica.
 
 ## 3. DES-DEC-01 — pendência humana (NÃO decidida por agentes)

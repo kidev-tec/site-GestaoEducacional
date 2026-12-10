@@ -33,7 +33,7 @@
   "f0Actions": {
     "gatesYmlLegacyRemoved": "N/A — este repo não possui gates.yml legado",
     "contextCreated": ["context/manifest.json", "context/foundation-readiness.md"],
-    "agentsMdPython3": "PENDING_HUMAN_CONSENT — agent-instruction file; edição preparada: linha 50 `python` -> `python3`"
+    "agentsMdPython3": "APPLIED — card t_72f1f976 item 1 (explicit human instruction): line 50 `python` -> `python3`"
   },
   "reviews": ["t_0605fb4b", "t_16783d3d", "t_8795f97a", "t_e1c033ae", "t_5068c812"],
   "pendingHumanDecisions": [
