@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "schema": "kidev-gov2-quality-floor@1",
+  "workspaces": {
+    "apps/web": {
+      "t1_core": [
+        "src/api-client/client.ts",
+        "src/components/DevBanner.tsx",
+        "src/hooks/useApiStatus.ts",
+        "src/hooks/useData.ts",
+        "src/hooks/useTenant.ts",
+        "src/lib/domain.ts"
+      ],
+      "t2_ratchet": {
+        "src/views/AuditView.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/views/EnrollmentsView.tsx": {
+          "statements": 100,
+          "branches": 96.96,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/views/LedgerView.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/views/PeopleView.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 92.3,
+          "lines": 100
+        }
+      },
+      "t3_excluded": ["src/main.tsx"]
+    }
+  }
+}

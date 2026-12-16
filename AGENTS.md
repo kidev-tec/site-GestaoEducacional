@@ -60,3 +60,13 @@ Interface local: `npm run setup`, `npm run doctor`, `npm run verify`. A verifica
 `ARCHITECTURE.md` (contrato estrutural) e `DESIGN.md` (contrato de experiência) devem ser lidos antes de modificar código ou UI. Ambos estão `DRAFT`; ADRs e specs `APPROVED` prevalecem sobre propostas conflitantes, conforme a hierarquia acima.
 
 `docs/PRODUCT/PRODUCT_VISION.md`, `docs/ARCHITECTURE/PLATFORM_STRATEGY.md`, `docs/GOVERNANCE/QUALITY_GATES_100.md`, `SPEC-DRIVEN-DEVELOPMENT.md`, `docs/GOVERNANCE/AUTONOMY_POLICY.md`, `docs/SECURITY/SECURITY_BASELINE.md`, `docs/BRAND/BRAND_BOOK.md`.
+
+## Piso de testes (GOV-2)
+
+Todo arquivo `.ts/.tsx` de `apps/web/src/` deve estar em exatamente um tier de `.github/quality-floor.json` (verificado por `scripts/verify-quality-floor.mjs` no job `unit-coverage`):
+
+- **T1 CORE** — 100×4 por arquivo (config vitest CORE, intocada). Hoje: `src/api-client/client.ts`, `src/components/DevBanner.tsx`, `src/hooks/useApiStatus.ts`, `src/hooks/useData.ts`, `src/hooks/useTenant.ts`, `src/lib/domain.ts`.
+- **T2 RATCHET** — piso numérico por arquivo (statements/branches/functions/lines), medido; **só sobe**. Remover chave só por promoção a T1.
+- **T3 EXCLUÍDO** — bootstrap/entrada/asset (não é alvo de unidade); só cresce por arquivo novo, nunca recebe arquivo de T1/T2.
+
+Regras: arquivo novo em `src/` entra no floor no mesmo PR; testes novos sobem o piso ao valor medido; promoção T2→T1 exige 100×4 (inclua no `coverage.include` do config CORE). Nunca baixar threshold, nunca encolher include, `stryker.conf.json` intocado. Execução FLOOR: `npm exec -w apps/web -- vitest run --config vitest.floor.config.ts --coverage`. Spec: SPEC-GOV-2 (vault `kidev-repo-governance`).
