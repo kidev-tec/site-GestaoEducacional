@@ -128,21 +128,50 @@ if (floor) {
     console.log(`${ws}: T1=${t1.length} T2=${t2.length} T3=${t3.length} src=${files.length}`)
   }
 
-  // 6. anti-shrink vs base
+  // 6. anti-shrink vs base (fail-closed: ref inválida/ilegível ≠ base válida sem floor)
   const baseRef = process.env.GOV2_BASE_REF
-  if (process.env.GOV2_SKIP_SHRINK === '1' || !baseRef) {
-    console.log('anti-shrink: pulado (sem GOV2_BASE_REF — evento push/local)')
+  const optional = process.env.GOV2_BASE_OPTIONAL === '1' // push: fallback best-effort vs origin/staging
+  let base = null
+  if (process.env.GOV2_SKIP_SHRINK === '1') {
+    console.log('anti-shrink: pulado (GOV2_SKIP_SHRINK=1)')
+  } else if (!baseRef) {
+    console.log('anti-shrink: pulado (sem GOV2_BASE_REF — execução local)')
   } else {
-    let baseText = null
+    const git = (args) =>
+      execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+    let resolved = false
     try {
-      baseText = execFileSync('git', ['show', `${baseRef}:${FLOOR_FILE}`], {
-        encoding: 'utf8',
-        stdio: ['ignore', 'pipe', 'ignore'],
-      })
+      git(['rev-parse', '--verify', '--quiet', `${baseRef}^{commit}`])
+      resolved = true
     } catch {
-      console.log(`anti-shrink: base ${baseRef} sem ${FLOOR_FILE} (primeira introdução) — pulado`)
+      if (optional)
+        console.log(
+          `anti-shrink: base ${baseRef} indisponível (fallback best-effort de push) — pulado`,
+        )
+      else
+        fail(
+          `anti-shrink: base ${baseRef} inválida/não resolvida — fetch falhou ou ref inexistente`,
+        )
     }
-    const base = baseText ? loadFloor(baseText, `${baseRef}:${FLOOR_FILE}`) : null
+    if (resolved) {
+      let hasFloor = true
+      try {
+        git(['cat-file', '-e', `${baseRef}:${FLOOR_FILE}`])
+      } catch {
+        hasFloor = false // base VÁLIDA, árvore sem o arquivo
+      }
+      if (!hasFloor)
+        console.log(
+          `anti-shrink: base ${baseRef} sem ${FLOOR_FILE} (primeira introdução, W1) — pulado`,
+        )
+      else {
+        try {
+          base = loadFloor(git(['show', `${baseRef}:${FLOOR_FILE}`]), `${baseRef}:${FLOOR_FILE}`)
+        } catch (e) {
+          fail(`anti-shrink: erro lendo ${baseRef}:${FLOOR_FILE}: ${e.message}`)
+        }
+      }
+    }
     if (base) {
       for (const [ws, bcfg] of Object.entries(base.workspaces)) {
         const cur = floor.workspaces[ws]
@@ -161,9 +190,13 @@ if (floor) {
             fail(`anti-shrink: ${ws}/${f} removido de T2 sem promoção a T1`)
             continue
           }
-          for (const m of METRICS)
-            if (Number(c[m]) < Number(bmin[m]))
+          for (const m of METRICS) {
+            const cv = Number(c[m])
+            if (c[m] === undefined || c[m] === null || !Number.isFinite(cv))
+              fail(`anti-shrink: ${ws}/${f} ${m} ausente/inválido no floor atual (base ${bmin[m]})`)
+            else if (cv < Number(bmin[m]))
               fail(`anti-shrink: ${ws}/${f} ${m} ${bmin[m]} -> ${c[m]} (piso só sobe)`)
+          }
         }
         for (const f of bcfg.t3_excluded ?? [])
           if (!(cur.t3_excluded ?? []).includes(f))

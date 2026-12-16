@@ -5,7 +5,7 @@ on:
   push:
     branches: [main, staging, staging-local, "docs/**", "feat/**", "fix/**"]
   pull_request:
-    branches: [main, staging, staging-local]
+    branches: [main, staging, staging-local, "docs/**", "feat/**", "fix/**"]
 
 concurrency:
   group: ci-pr-${{ github.ref }}
@@ -119,12 +119,21 @@ jobs:
         run: node scripts/verify-coverage-reports.mjs
       - name: floor run (GOV-2 D-3 — T1∪T2 sem thresholds)
         run: npm exec -w apps/web -- vitest run --config vitest.floor.config.ts --coverage
+      - name: selftest anti-shrink (GOV-2 D-4 — RF-03/RF-08)
+        run: node scripts/verify-quality-floor.selftest.mjs
       - name: verify-quality-floor (GOV-2 D-4 — completude, T1=100, T2>=piso, anti-shrink)
         env:
-          GOV2_BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.event.pull_request.base.ref) || '' }}
+          GOV2_EVENT: ${{ github.event_name }}
+          GOV2_PR_BASE: ${{ github.event.pull_request.base.ref }}
         run: |
-          if [ -n "$GOV2_BASE_REF" ]; then
-            git fetch --no-tags --depth=1 origin "${GOV2_BASE_REF#origin/}:refs/remotes/${GOV2_BASE_REF}" || true
+          # PR: base = origin/<base.ref>, fetch OBRIGATÓRIO (fail-closed, sem `|| true`).
+          # push: fallback documentado best-effort vs origin/staging (D-4); indisponível => pulado com log.
+          if [ "$GOV2_EVENT" = "pull_request" ]; then
+            export GOV2_BASE_REF="origin/${GOV2_PR_BASE}"
+            git fetch --no-tags --depth=1 origin "${GOV2_PR_BASE}:refs/remotes/${GOV2_BASE_REF}"
+          else
+            export GOV2_BASE_REF="origin/staging" GOV2_BASE_OPTIONAL=1
+            git fetch --no-tags --depth=1 origin "staging:refs/remotes/origin/staging" || echo "fetch origin/staging indisponível (push best-effort)"
           fi
           node scripts/verify-quality-floor.mjs
       - name: report
