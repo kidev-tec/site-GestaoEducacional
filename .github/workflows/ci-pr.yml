@@ -118,7 +118,7 @@ jobs:
       - name: verify-coverage-reports (relatório obrigatório — Req 14)
         run: node scripts/verify-coverage-reports.mjs
       - name: floor run (GOV-2 D-3 — T1∪T2 sem thresholds)
-        run: npm --prefix apps/web exec -- vitest run --config vitest.floor.config.ts --coverage
+        run: npm exec -w apps/web -- vitest run --config vitest.floor.config.ts --coverage
       - name: verify-quality-floor (GOV-2 D-4 — completude, T1=100, T2>=piso, anti-shrink)
         env:
           GOV2_BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.event.pull_request.base.ref) || '' }}
