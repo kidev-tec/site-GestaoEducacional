@@ -13,10 +13,10 @@
       ],
       "t2_ratchet": {
         "src/views/AuditView.tsx": {
-          "statements": 0,
-          "branches": 0,
-          "functions": 0,
-          "lines": 0
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
         },
         "src/views/EnrollmentsView.tsx": {
           "statements": 0,
@@ -25,10 +25,10 @@
           "lines": 0
         },
         "src/views/LedgerView.tsx": {
-          "statements": 0,
-          "branches": 0,
-          "functions": 0,
-          "lines": 0
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
         },
         "src/views/PeopleView.tsx": {
           "statements": 0,
