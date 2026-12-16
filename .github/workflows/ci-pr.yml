@@ -117,8 +117,25 @@ jobs:
         run: npm test
       - name: verify-coverage-reports (relatório obrigatório — Req 14)
         run: node scripts/verify-coverage-reports.mjs
+      - name: floor run (GOV-2 D-3 — T1∪T2 sem thresholds)
+        run: npm --prefix apps/web exec -- vitest run --config vitest.floor.config.ts --coverage
+      - name: verify-quality-floor (GOV-2 D-4 — completude, T1=100, T2>=piso, anti-shrink)
+        env:
+          GOV2_BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.event.pull_request.base.ref) || '' }}
+        run: |
+          if [ -n "$GOV2_BASE_REF" ]; then
+            git fetch --no-tags --depth=1 origin "${GOV2_BASE_REF#origin/}:refs/remotes/${GOV2_BASE_REF}" || true
+          fi
+          node scripts/verify-quality-floor.mjs
       - name: report
         run: node scripts/report-result.mjs unit-coverage
+      - name: upload coverage-floor (GOV-2)
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: coverage-floor-${{ github.run_id }}
+          path: apps/web/coverage-floor/coverage-summary.json
+          if-no-files-found: error
       - name: upload result
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
