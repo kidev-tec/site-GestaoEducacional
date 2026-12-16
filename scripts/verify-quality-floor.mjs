@@ -3,11 +3,12 @@
  * GOV-2 D-4 — verify-quality-floor: piso de testes incremental + ratchet.
  * Uso: node scripts/verify-quality-floor.mjs   (após o floor run do vitest)
  * Env: GOV2_BASE_REF (ref base p/ anti-shrink; CI: origin/<base.ref>), GOV2_SKIP_SHRINK=1.
- * Checks: schema, completude, sync include==T1∪T2, T1=100, T2>=floor, anti-shrink vs base.
+ * Checks: schema, workspace obrigatório, completude (não-vazia), config CORE 100×4 perFile + include⊇T1,
+ * sync include==T1∪T2, T1=100, T2>=floor, anti-shrink vs base.
  */
 import { execFileSync } from 'node:child_process'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
-import { join, relative } from 'node:path'
+import { join, matchesGlob, relative } from 'node:path'
 
 const FLOOR_FILE = '.github/quality-floor.json'
 const SCHEMA = 'kidev-gov2-quality-floor@1'
@@ -47,6 +48,45 @@ function parseFloorInclude(file) {
   return [...m[1].matchAll(/['"]([^'"]+)['"]/g)].map((x) => x[1])
 }
 
+// RF-01: workspaces do package.json raiz com código TS (src/) são OBRIGATÓRIOS no floor.
+function listWorkspaces() {
+  let globs = []
+  try {
+    const w = JSON.parse(readFileSync('package.json', 'utf8')).workspaces
+    globs = Array.isArray(w) ? w : (w?.packages ?? [])
+  } catch (e) {
+    fail(`package.json ilegível: ${e.message}`)
+  }
+  const out = []
+  for (const g of globs) {
+    if (!g.includes('*')) {
+      if (existsSync(g) && statSync(g).isDirectory()) out.push(g) // workspace literal
+      continue
+    }
+    const base = g.split('/*')[0]
+    if (!existsSync(base) || !statSync(base).isDirectory()) continue
+    for (const name of readdirSync(base)) {
+      const ws = `${base}/${name}`
+      if (statSync(ws).isDirectory() && matchesGlob(ws, g)) out.push(ws)
+    }
+  }
+  return out
+}
+
+// RF-04: parse mínimo do bloco coverage de uma config CORE (vite.config.ts / vitest.config.ts).
+function parseCoreCoverage(file) {
+  const src = readFileSync(file, 'utf8')
+  const inc = parseFloorInclude(file)
+  const th = src.match(/thresholds\s*:\s*\{([^}]*)\}/)
+  const thresholds = {}
+  if (th)
+    for (const m of th[1].matchAll(/(\w+)\s*:\s*(true|false|[\d.]+)/g)) thresholds[m[1]] = m[2]
+  return { include: inc, thresholds }
+}
+
+// include cobre o arquivo? (glob do vitest, relativo ao workspace)
+const covers = (include, file) => include.some((g) => g === file || matchesGlob(file, g))
+
 const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x))
 
 if (!existsSync(FLOOR_FILE)) {
@@ -56,6 +96,13 @@ if (!existsSync(FLOOR_FILE)) {
 const floor = loadFloor(readFileSync(FLOOR_FILE, 'utf8'), FLOOR_FILE)
 
 if (floor) {
+  for (const ws of listWorkspaces()) {
+    const hasSrc = existsSync(join(ws, 'src')) && walk(join(ws, 'src')).length > 0
+    if (hasSrc && !floor.workspaces[ws])
+      fail(
+        `${ws}: workspace com src/ ausente de ${FLOOR_FILE}.workspaces (obrigatório — classifique T1/T2/T3)`,
+      )
+  }
   for (const [ws, cfg] of Object.entries(floor.workspaces)) {
     const t1 = cfg.t1_core ?? []
     const t2 = Object.keys(cfg.t2_ratchet ?? {})
@@ -82,6 +129,30 @@ if (floor) {
     }
     for (const f of tiers.keys()) {
       if (!files.includes(f)) fail(`${ws}/${f}: listado no floor mas inexistente em src/`)
+    }
+
+    // 2b. workspace com src não pode ter classificação vazia
+    if (files.length > 0 && t1.length + t2.length + t3.length === 0)
+      fail(`${ws}: ${files.length} arquivos em src/ mas classificação vazia (T1/T2/T3)`)
+
+    // 2c. RF-04: config CORE do workspace — thresholds 100×4 perFile + include ⊇ T1
+    const coreFile = ['vite.config.ts', 'vitest.config.ts']
+      .map((n) => join(ws, n))
+      .find((p) => existsSync(p))
+    if (!coreFile) fail(`${ws}: config CORE (vite.config.ts/vitest.config.ts) AUSENTE`)
+    else {
+      const core = parseCoreCoverage(coreFile)
+      for (const m of METRICS)
+        if (Number(core.thresholds[m]) !== 100)
+          fail(
+            `${coreFile}: coverage.thresholds.${m}=${core.thresholds[m] ?? 'ausente'} (esperado 100)`,
+          )
+      if (core.thresholds.perFile !== 'true')
+        fail(`${coreFile}: coverage.thresholds.perFile != true`)
+      if (!core.include) fail(`${coreFile}: coverage.include não encontrado`)
+      else
+        for (const f of t1)
+          if (!covers(core.include, f)) fail(`${coreFile}: coverage.include não cobre T1 ${f}`)
     }
 
     // 3. sync include do floor config == T1 ∪ T2
