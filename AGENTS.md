@@ -65,7 +65,7 @@ Interface local: `npm run setup`, `npm run doctor`, `npm run verify`. A verifica
 
 Todo arquivo `.ts/.tsx` de `apps/web/src/` deve estar em exatamente um tier de `.github/quality-floor.json` (verificado por `scripts/verify-quality-floor.mjs` no job `unit-coverage`):
 
-- **T1 CORE** — 100×4 por arquivo (config vitest CORE, intocada). Hoje: `src/api-client/client.ts`, `src/hooks/useData.ts`, `src/lib/domain.ts`.
+- **T1 CORE** — 100×4 por arquivo (config vitest CORE, intocada). Hoje: `src/api-client/client.ts`, `src/components/DevBanner.tsx`, `src/hooks/useApiStatus.ts`, `src/hooks/useData.ts`, `src/hooks/useTenant.ts`, `src/lib/domain.ts`.
 - **T2 RATCHET** — piso numérico por arquivo (statements/branches/functions/lines), medido; **só sobe**. Remover chave só por promoção a T1.
 - **T3 EXCLUÍDO** — bootstrap/entrada/asset (não é alvo de unidade); só cresce por arquivo novo, nunca recebe arquivo de T1/T2.
 
