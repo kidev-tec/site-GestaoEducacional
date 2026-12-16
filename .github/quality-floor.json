@@ -19,10 +19,10 @@
           "lines": 100
         },
         "src/views/EnrollmentsView.tsx": {
-          "statements": 0,
-          "branches": 0,
-          "functions": 0,
-          "lines": 0
+          "statements": 100,
+          "branches": 96.96,
+          "functions": 100,
+          "lines": 100
         },
         "src/views/LedgerView.tsx": {
           "statements": 100,
@@ -31,10 +31,10 @@
           "lines": 100
         },
         "src/views/PeopleView.tsx": {
-          "statements": 0,
-          "branches": 0,
-          "functions": 0,
-          "lines": 0
+          "statements": 100,
+          "branches": 100,
+          "functions": 92.3,
+          "lines": 100
         }
       },
       "t3_excluded": ["src/main.tsx"]
