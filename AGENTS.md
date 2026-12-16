@@ -69,4 +69,4 @@ Todo arquivo `.ts/.tsx` de `apps/web/src/` deve estar em exatamente um tier de `
 - **T2 RATCHET** — piso numérico por arquivo (statements/branches/functions/lines), medido; **só sobe**. Remover chave só por promoção a T1.
 - **T3 EXCLUÍDO** — bootstrap/entrada/asset (não é alvo de unidade); só cresce por arquivo novo, nunca recebe arquivo de T1/T2.
 
-Regras: arquivo novo em `src/` entra no floor no mesmo PR; testes novos sobem o piso ao valor medido; promoção T2→T1 exige 100×4 (inclua no `coverage.include` do config CORE). Nunca baixar threshold, nunca encolher include, `stryker.conf.json` intocado. Execução FLOOR: `npm --prefix apps/web exec -- vitest run --config vitest.floor.config.ts --coverage`. Spec: SPEC-GOV-2 (vault `kidev-repo-governance`).
+Regras: arquivo novo em `src/` entra no floor no mesmo PR; testes novos sobem o piso ao valor medido; promoção T2→T1 exige 100×4 (inclua no `coverage.include` do config CORE). Nunca baixar threshold, nunca encolher include, `stryker.conf.json` intocado. Execução FLOOR: `npm exec -w apps/web -- vitest run --config vitest.floor.config.ts --coverage`. Spec: SPEC-GOV-2 (vault `kidev-repo-governance`).
