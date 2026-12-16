@@ -3,35 +3,39 @@
   "schema": "kidev-gov2-quality-floor@1",
   "workspaces": {
     "apps/web": {
-      "t1_core": ["src/api-client/client.ts", "src/hooks/useData.ts", "src/lib/domain.ts"],
+      "t1_core": [
+        "src/api-client/client.ts",
+        "src/components/DevBanner.tsx",
+        "src/hooks/useApiStatus.ts",
+        "src/hooks/useData.ts",
+        "src/hooks/useTenant.ts",
+        "src/lib/domain.ts"
+      ],
       "t2_ratchet": {
-        "src/components/DevBanner.tsx": {
-          "statements": 100,
-          "branches": 100,
-          "functions": 100,
-          "lines": 100
+        "src/views/AuditView.tsx": {
+          "statements": 0,
+          "branches": 0,
+          "functions": 0,
+          "lines": 0
         },
-        "src/hooks/useApiStatus.ts": {
-          "statements": 100,
-          "branches": 100,
-          "functions": 100,
-          "lines": 100
-        },
-        "src/hooks/useTenant.ts": {
-          "statements": 90.62,
-          "branches": 100,
-          "functions": 80,
-          "lines": 90.62
-        },
-        "src/views/AuditView.tsx": { "statements": 0, "branches": 0, "functions": 0, "lines": 0 },
         "src/views/EnrollmentsView.tsx": {
           "statements": 0,
           "branches": 0,
           "functions": 0,
           "lines": 0
         },
-        "src/views/LedgerView.tsx": { "statements": 0, "branches": 0, "functions": 0, "lines": 0 },
-        "src/views/PeopleView.tsx": { "statements": 0, "branches": 0, "functions": 0, "lines": 0 }
+        "src/views/LedgerView.tsx": {
+          "statements": 0,
+          "branches": 0,
+          "functions": 0,
+          "lines": 0
+        },
+        "src/views/PeopleView.tsx": {
+          "statements": 0,
+          "branches": 0,
+          "functions": 0,
+          "lines": 0
+        }
       },
       "t3_excluded": ["src/main.tsx"]
     }
